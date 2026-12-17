@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAG FORCE GX Database</title>
+<style>
+:root{--bg:#eef1f6;--fg:#101a2e;--card:#fff;--mut:#5d6880;--bd:#d3d9e6;--pack:#2f5fd0;--duel:#c8372d;--tag:#e8b92f;--hd:#101a2e;--hf:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#0b1120;--fg:#e8ecf5;--card:#151d31;--mut:#97a2bb;--bd:#2a3550;--pack:#6f98ff;--duel:#ff7d72;--hd:#070b15}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+header{background:var(--hd);color:var(--hf);border-bottom:4px solid var(--tag);position:sticky;top:0;z-index:20}
+.top{max-width:1100px;margin:auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center}
+.logo{font:800 1.1rem "Trebuchet MS",system-ui,sans-serif;letter-spacing:.02em;color:var(--hf);text-decoration:none}
+nav{display:flex;gap:4px;flex-wrap:wrap;flex:1}
+nav a{color:#c9d3ea;text-decoration:none;padding:4px 10px;border-radius:6px}
+nav a.on{background:var(--tag);color:#101a2e;font-weight:700}
+#lang{background:none;border:1px solid #5d6a8a;color:var(--hf);border-radius:6px;padding:4px 10px;cursor:pointer}
+main{max-width:1100px;margin:auto;padding:20px 16px 48px}
+h1{font:800 clamp(1.7rem,5vw,2.6rem)/1.1 "Trebuchet MS",system-ui,sans-serif;margin:.2em 0 .4em}
+h2,h3{margin:1.2em 0 .4em}
+.mut{color:var(--mut)}
+a{color:var(--pack)}
+.btn,button{font:inherit}
+.cta{display:inline-block;background:var(--duel);color:#fff;text-decoration:none;font-weight:700;padding:10px 20px;border-radius:8px;margin:12px 0}
+.note{border-left:4px solid var(--tag);background:var(--card);padding:10px 14px;border-radius:0 8px 8px 0;margin:18px 0}
+.bar{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.bar input{flex:1 1 220px}
+input,select,.bar button{padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+.bar button.on{background:var(--hd);color:var(--hf);border-color:var(--hd)}
+:focus-visible{outline:3px solid var(--tag);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px}
+.c{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:inherit;font-size:.9rem;font-weight:600}
+.im{aspect-ratio:59/86;background:var(--bd);border-radius:4px;overflow:hidden;transition:transform .15s}
+.im img{width:100%;height:100%;object-fit:cover;display:block}
+@media(hover:hover){.c:hover .im{transform:scale(1.9);position:relative;z-index:5;box-shadow:0 8px 28px #0007}}
+details{background:var(--card);border:1px solid var(--bd);border-radius:8px;margin-bottom:8px}
+summary{display:flex;align-items:center;gap:12px;padding:8px 12px;cursor:pointer}
+summary .im{width:44px;flex:none}
+details>div{padding:0 14px 12px}
+.tag{display:inline-block;font-size:.75rem;padding:1px 8px;border-radius:99px;border:1px solid var(--tag);margin-left:6px}
+.k-pack{border-left:4px solid var(--pack);padding-left:8px}
+.k-duelist{border-left:4px solid var(--duel);padding-left:8px}
+ul.s{list-style:none;padding:0}
+ul.s li{margin:8px 0}
+.det{display:grid;grid-template-columns:minmax(0,260px) 1fr;gap:24px}
+@media(max-width:640px){.det{grid-template-columns:1fr}.det .im{max-width:240px}}
+footer{max-width:1100px;margin:auto;padding:0 16px 32px;color:var(--mut);font-size:.85rem}
+@media(prefers-reduced-motion:reduce){.im{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="top"><a class="logo" href="#/">TAG FORCE GX DB</a><nav id="nav"></nav><button id="lang" aria-label="Language">IT / EN</button></div></header>
+<main id="app"></main>
+<footer id="foot"></footer>
+<script>
+const REPO='JMIKEPAD/wiki-yu-gi-oh-tag-force'; // cambia con il tuo repository GitHub (per le segnalazioni)
+const T={
+it:{home:'Home',cards:'Carte',ban:'Ban list',online:'Online',
+title:'Quali carte ci sono in TAG FORCE GX e dove trovarle',
+intro:'Database non ufficiale del remake di Yu-Gi-Oh! GX Tag Force 3: cerca una carta e scopri in quale busta o da quale duellante si ottiene.',
+f1:'Cerca e filtra per nome, tipo, busta o duellante.',f2:'Vista a griglia o a lista.',f3:'Segnala dove hai trovato una carta: i dati migliorano con il contributo di tutti.',
+cta:'Sfoglia le carte',warn:'I dati partono dal gioco originale e verranno verificati dopo l’uscita del remake (16 febbraio 2027). Ogni dato mostra il suo stato.',
+search:'Cerca per nome o effetto',allTypes:'Tutti i tipi',allSrc:'Ogni fonte',allNames:'Tutte le buste e i duellanti',pack:'Busta',duelist:'Duellante',noSrc:'Senza fonte nota',
+grid:'Griglia',list:'Lista',open:'Apri la scheda',where:'Dove si ottiene',samples:'campioni',noData:'Fonte non ancora nota. Sai dove si trova? Segnalalo.',
+st_original:'dall’originale, da verificare',st_verified:'verificato nel remake',st_demo:'dato dimostrativo',back:'Torna alle carte',report:'Segnala una fonte per questa carta',notFound:'Carta non trovata.',
+soon:'In arrivo dopo l’uscita del gioco.',banTxt:'Qui ci sarà la lista delle carte vietate, limitate e semi-limitate del gioco.',onlineTxt:'Qui ci saranno i mazzi online più usati, inviati dalla community.',
+fan:'Sito non ufficiale. Yu-Gi-Oh! e le relative carte sono marchi di Konami.',err:'Impossibile caricare i dati. Apri il sito da GitHub Pages o da un server locale.'},
+en:{home:'Home',cards:'Cards',ban:'Ban list',online:'Online',
+title:'Which cards are in TAG FORCE GX and where to find them',
+intro:'Unofficial database for the Yu-Gi-Oh! GX Tag Force 3 remake: look up a card and see which pack or duelist it comes from.',
+f1:'Search and filter by name, type, pack or duelist.',f2:'Grid or list view.',f3:'Report where you found a card: the data improves with everyone’s help.',
+cta:'Browse cards',warn:'Data starts from the original game and will be verified after the remake launches (February 16, 2027). Each entry shows its status.',
+search:'Search by name or effect',allTypes:'All types',allSrc:'Any source',allNames:'All packs and duelists',pack:'Pack',duelist:'Duelist',noSrc:'No known source',
+grid:'Grid',list:'List',open:'Open card page',where:'Where to get it',samples:'samples',noData:'Source not known yet. Do you know where it drops? Report it.',
+st_original:'from the original, to be verified',st_verified:'verified in the remake',st_demo:'demo data',back:'Back to cards',report:'Report a source for this card',notFound:'Card not found.',
+soon:'Coming after the game launches.',banTxt:'The game’s forbidden, limited and semi-limited cards will be listed here.',onlineTxt:'The most used online decks, submitted by the community, will appear here.',
+fan:'Unofficial fan site. Yu-Gi-Oh! and its cards are trademarks of Konami.',err:'Could not load data. Open the site from GitHub Pages or a local server.'}};
+let L='en',D=[],S={q:'',ty:'',sr:'',nm:'',v:'grid'};
+try{L=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='it'?'it':'en')}catch(x){}
+const $=s=>document.querySelector(s);
+const e=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const t=k=>T[L][k]||k;
+const nm=c=>c.name[L]||c.name.en;
+const ef=c=>(c.effect&&(c.effect[L]||c.effect.en))||'—';
+const im=c=>`<div class="im"><img loading="lazy" alt="" src="img/${e(c.id)}.jpg" onerror="this.remove()"></div>`;
+const src=c=>(c.sources||[]).length?`<ul class="s">${c.sources.map(s=>`<li class="k-${e(s.kind)}">${t(s.kind)}: <b>${e(s.name)}</b>${s.rate!=null?` — ${e(s.rate)}%`:''}${s.samples?` (${e(s.samples)} ${t('samples')})`:''}<span class="tag">${t('st_'+s.status)}</span></li>`).join('')}</ul>`:`<p class="mut">${t('noData')}</p>`;
+const info=c=>`<p class="mut">${e(c.type)}${c.atk!=null?` · ATK ${e(c.atk)}`:''}${c.def!=null?` / DEF ${e(c.def)}`:''}</p><p>${e(ef(c))}</p><h3>${t('where')}</h3>${src(c)}`;
+
+function home(){$('#app').innerHTML=`<h1>${t('title')}</h1><p>${t('intro')}</p><ul><li>${t('f1')}</li><li>${t('f2')}</li><li>${t('f3')}</li></ul><a class="cta" href="#/cards">${t('cta')}</a><p class="note">${t('warn')}</p>`}
+
+function cardsPage(){
+ const types=[...new Set(D.map(c=>c.type))].sort();
+ const names=[...new Set(D.flatMap(c=>(c.sources||[]).map(s=>s.name)))].sort();
+ const opt=(arr,cur,all)=>`<option value="">${all}</option>`+arr.map(x=>`<option ${x===cur?'selected':''}>${e(x)}</option>`).join('');
+ $('#app').innerHTML=`<div class="bar"><input id="q" type="search" placeholder="${t('search')}" value="${e(S.q)}" aria-label="${t('search')}">
+ <select id="ty" aria-label="${t('allTypes')}">${opt(types,S.ty,t('allTypes'))}</select>
+ <select id="sr" aria-label="${t('allSrc')}">${[['','allSrc'],['pack','pack'],['duelist','duelist'],['none','noSrc']].map(([v,k])=>`<option value="${v}" ${v===S.sr?'selected':''}>${t(k)}</option>`).join('')}</select>
+ <select id="nm" aria-label="${t('allNames')}">${opt(names,S.nm,t('allNames'))}</select>
+ <button id="vg" class="${S.v==='grid'?'on':''}">${t('grid')}</button><button id="vl" class="${S.v==='list'?'on':''}">${t('list')}</button></div><p id="cnt" class="mut"></p><div id="res"></div>`;
+ $('#q').oninput=x=>{S.q=x.target.value;res()};
+ $('#ty').onchange=x=>{S.ty=x.target.value;res()};
+ $('#sr').onchange=x=>{S.sr=x.target.value;res()};
+ $('#nm').onchange=x=>{S.nm=x.target.value;res()};
+ $('#vg').onclick=()=>{S.v='grid';cardsPage()};
+ $('#vl').onclick=()=>{S.v='list';cardsPage()};
+ res();
+}
+function res(){
+ const q=S.q.toLowerCase();
+ const r=D.filter(c=>{const s=c.sources||[];
+  return (!S.ty||c.type===S.ty)&&(!S.sr||(S.sr==='none'?!s.length:s.some(x=>x.kind===S.sr)))&&(!S.nm||s.some(x=>x.name===S.nm))&&
+  (!q||(c.name.en+' '+(c.name.it||'')+' '+ef(c)).toLowerCase().includes(q))});
+ $('#cnt').textContent=r.length+' / '+D.length;
+ $('#res').innerHTML=S.v==='grid'?`<div class="grid">${r.map(c=>`<a class="c" href="#/card/${e(c.id)}">${im(c)}<span>${e(nm(c))}</span></a>`).join('')}</div>`
+  :r.map(c=>`<details><summary>${im(c)}<b>${e(nm(c))}</b></summary><div>${info(c)}<a href="#/card/${e(c.id)}">${t('open')}</a></div></details>`).join('');
+}
+function cardPage(id){
+ const c=D.find(x=>String(x.id)===id);
+ if(!c){$('#app').innerHTML=`<p>${t('notFound')}</p><a href="#/cards">${t('back')}</a>`;return}
+ const url=`https://github.com/${REPO}/issues/new?title=${encodeURIComponent('Fonte: '+c.name.en)}&body=${encodeURIComponent('Carta/Card: '+c.name.en+' ('+c.id+')\nBusta o duellante / Pack or duelist:\nPercentuale / Rate (opzionale):\n')}`;
+ $('#app').innerHTML=`<p><a href="#/cards">← ${t('back')}</a></p><div class="det">${im(c)}<div><h1>${e(nm(c))}</h1>${info(c)}<p><a href="${url}" target="_blank" rel="noopener">${t('report')}</a></p></div></div>`;
+}
+function stub(k){$('#app').innerHTML=`<h1>${t(k)}</h1><p>${t(k==='ban'?'banTxt':'onlineTxt')}</p><p class="note">${t('soon')}</p>`}
+
+function render(){
+ const h=location.hash.slice(1)||'/';
+ document.documentElement.lang=L;
+ $('#nav').innerHTML=[['/','home'],['/cards','cards'],['/banlist','ban'],['/online','online']].map(([p,k])=>`<a href="#${p}" ${(h===p||(p!=='/'&&h.startsWith(p))||(p==='/cards'&&h.startsWith('/card/')))?'class="on"':''}>${t(k)}</a>`).join('');
+ $('#foot').textContent=t('fan');
+ if(h==='/')home();
+ else if(h.startsWith('/card/'))cardPage(decodeURIComponent(h.slice(6)));
+ else if(h==='/cards')cardsPage();
+ else if(h==='/banlist')stub('ban');
+ else if(h==='/online')stub('online');
+ else home();
+ window.scrollTo(0,0);
+}
+$('#lang').onclick=()=>{L=L==='it'?'en':'it';try{localStorage.setItem('lang',L)}catch(x){}render()};
+window.addEventListener('hashchange',render);
+fetch('data/cards.json').then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{$('#app').innerHTML=`<p>${t('err')}</p>`});
+</script>
+</body>
+</html>

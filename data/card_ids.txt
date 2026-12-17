@@ -1,0 +1,5 @@
+# Un ID carta (passcode) per riga. Qui va l'elenco delle carte dell'originale Tag Force 3.
+46986414  # Dark Magician
+89631139  # Blue-Eyes White Dragon
+57116033  # Winged Kuriboh
+21844576  # Elemental HERO Avian
