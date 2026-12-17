@@ -1,8 +1,62 @@
 [
-  {"id":46986414,"name":{"en":"Dark Magician","it":"Mago Nero"},"type":"Normal Monster","atk":2500,"def":2100,"effect":{},
-   "sources":[{"kind":"pack","name":"Pack di esempio / Sample pack","rate":null,"samples":0,"status":"demo"}]},
-  {"id":89631139,"name":{"en":"Blue-Eyes White Dragon","it":"Drago Bianco Occhi Blu"},"type":"Normal Monster","atk":3000,"def":2500,"effect":{},"sources":[]},
-  {"id":57116033,"name":{"en":"Winged Kuriboh","it":"Kuriboh Alato"},"type":"Effect Monster","atk":300,"def":200,"effect":{},"sources":[]},
-  {"id":21844576,"name":{"en":"Elemental HERO Avian","it":"Elemental HERO Avian"},"type":"Effect Monster","atk":1000,"def":1000,"effect":{},
-   "sources":[{"kind":"duelist","name":"Duellante di esempio / Sample duelist","rate":null,"samples":0,"status":"demo"}]}
+ {
+  "id": 89631139,
+  "name": {
+   "en": "Blue-Eyes White Dragon",
+   "it": "Drago Bianco Occhi Blu"
+  },
+  "type": "Normal Monster",
+  "atk": 3000,
+  "def": 2500,
+  "effect": {
+   "en": "This legendary dragon is a powerful engine of destruction. Virtually invincible, very few have faced this awesome creature and lived to tell the tale.",
+   "it": "Questo drago leggendario è una potente macchina distruttrice. Praticamente invincibile, sono in pochi ad aver fronteggiato questa creatura ed essere sopravvissuti per raccontarlo."
+  },
+  "sources": []
+ },
+ {
+  "id": 46986414,
+  "name": {
+   "en": "Dark Magician",
+   "it": "Mago Nero"
+  },
+  "type": "Normal Monster",
+  "atk": 2500,
+  "def": 2100,
+  "effect": {
+   "en": "''The ultimate wizard in terms of attack and defense.''",
+   "it": "Il più potente tra i maghi per abilità offensive e difensive."
+  },
+  "sources": []
+ },
+ {
+  "id": 21844576,
+  "name": {
+   "en": "Elemental HERO Avian",
+   "it": "Avian EROE Elementale"
+  },
+  "type": "Normal Monster",
+  "atk": 1000,
+  "def": 1000,
+  "effect": {
+   "en": "A winged Elemental HERO who wheels through the sky and manipulates the wind. His signature move, Featherbreak, gives villainy a blow from sky-high.",
+   "it": "Un EROE Elementale alato che volteggia nel cielo e manipola il vento. La sua mossa segreta, Colpo di Piuma, colpisce la malvagità dall'alto dei cieli."
+  },
+  "sources": []
+ },
+ {
+  "id": 57116033,
+  "name": {
+   "en": "Winged Kuriboh",
+   "it": "Kuriboh Alato"
+  },
+  "type": "Effect Monster",
+  "atk": 300,
+  "def": 200,
+  "effect": {
+   "en": "If this card on the field is destroyed and sent to the GY: For the rest of this turn, you take no battle damage.",
+   "it": "Se questa carta sul Terreno viene distrutta e mandata al Cimitero: per il resto di questo turno, non subisci danno da combattimento."
+  },
+  "sources": []
+ }
 ]

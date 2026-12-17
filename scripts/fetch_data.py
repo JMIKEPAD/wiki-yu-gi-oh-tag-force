@@ -18,8 +18,12 @@ for line in (ROOT / "data/card_ids.txt").read_text().splitlines():
     line = line.split("#")[0].strip()
     if line:
         ids.append(line)
-sp = ROOT / "data/sources.json"
-sources = json.loads(sp.read_text()) if sp.exists() else {}
+sources = {}
+for fn in ("sources_packs.json", "sources.json"):  # buste importate + fonti manuali
+    p = ROOT / "data" / fn
+    if p.exists():
+        for k, v in json.loads(p.read_text()).items():
+            sources.setdefault(k, []).extend(v)
 (ROOT / "img").mkdir(exist_ok=True)
 
 

@@ -54,7 +54,7 @@ footer{max-width:1100px;margin:auto;padding:0 16px 32px;color:var(--mut);font-si
 <main id="app"></main>
 <footer id="foot"></footer>
 <script>
-const REPO='JMIKEPAD/wiki-yu-gi-oh-tag-force'; // cambia con il tuo repository GitHub (per le segnalazioni)
+const REPO='TUO-UTENTE/TUO-REPO'; // cambia con il tuo repository GitHub (per le segnalazioni)
 const T={
 it:{home:'Home',cards:'Carte',ban:'Ban list',online:'Online',
 title:'Quali carte ci sono in TAG FORCE GX e dove trovarle',
@@ -65,7 +65,7 @@ search:'Cerca per nome o effetto',allTypes:'Tutti i tipi',allSrc:'Ogni fonte',al
 grid:'Griglia',list:'Lista',open:'Apri la scheda',where:'Dove si ottiene',samples:'campioni',noData:'Fonte non ancora nota. Sai dove si trova? Segnalalo.',
 st_original:'dall’originale, da verificare',st_verified:'verificato nel remake',st_demo:'dato dimostrativo',back:'Torna alle carte',report:'Segnala una fonte per questa carta',notFound:'Carta non trovata.',
 soon:'In arrivo dopo l’uscita del gioco.',banTxt:'Qui ci sarà la lista delle carte vietate, limitate e semi-limitate del gioco.',onlineTxt:'Qui ci saranno i mazzi online più usati, inviati dalla community.',
-fan:'Sito non ufficiale. Yu-Gi-Oh! e le relative carte sono marchi di Konami.',err:'Impossibile caricare i dati. Apri il sito da GitHub Pages o da un server locale.'},
+fan:'Sito non ufficiale. Yu-Gi-Oh! e le relative carte sono marchi di Konami. Dati sulle buste da Yugipedia (CC BY-SA).',err:'Impossibile caricare i dati. Apri il sito da GitHub Pages o da un server locale.'},
 en:{home:'Home',cards:'Cards',ban:'Ban list',online:'Online',
 title:'Which cards are in TAG FORCE GX and where to find them',
 intro:'Unofficial database for the Yu-Gi-Oh! GX Tag Force 3 remake: look up a card and see which pack or duelist it comes from.',
@@ -75,7 +75,7 @@ search:'Search by name or effect',allTypes:'All types',allSrc:'Any source',allNa
 grid:'Grid',list:'List',open:'Open card page',where:'Where to get it',samples:'samples',noData:'Source not known yet. Do you know where it drops? Report it.',
 st_original:'from the original, to be verified',st_verified:'verified in the remake',st_demo:'demo data',back:'Back to cards',report:'Report a source for this card',notFound:'Card not found.',
 soon:'Coming after the game launches.',banTxt:'The game’s forbidden, limited and semi-limited cards will be listed here.',onlineTxt:'The most used online decks, submitted by the community, will appear here.',
-fan:'Unofficial fan site. Yu-Gi-Oh! and its cards are trademarks of Konami.',err:'Could not load data. Open the site from GitHub Pages or a local server.'}};
+fan:'Unofficial fan site. Yu-Gi-Oh! and its cards are trademarks of Konami. Pack data from Yugipedia (CC BY-SA).',err:'Could not load data. Open the site from GitHub Pages or a local server.'}};
 let L='en',D=[],S={q:'',ty:'',sr:'',nm:'',v:'grid'};
 try{L=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='it'?'it':'en')}catch(x){}
 const $=s=>document.querySelector(s);
@@ -84,7 +84,7 @@ const t=k=>T[L][k]||k;
 const nm=c=>c.name[L]||c.name.en;
 const ef=c=>(c.effect&&(c.effect[L]||c.effect.en))||'—';
 const im=c=>`<div class="im"><img loading="lazy" alt="" src="img/${e(c.id)}.jpg" onerror="this.remove()"></div>`;
-const src=c=>(c.sources||[]).length?`<ul class="s">${c.sources.map(s=>`<li class="k-${e(s.kind)}">${t(s.kind)}: <b>${e(s.name)}</b>${s.rate!=null?` — ${e(s.rate)}%`:''}${s.samples?` (${e(s.samples)} ${t('samples')})`:''}<span class="tag">${t('st_'+s.status)}</span></li>`).join('')}</ul>`:`<p class="mut">${t('noData')}</p>`;
+const src=c=>(c.sources||[]).length?`<ul class="s">${c.sources.map(s=>`<li class="k-${e(s.kind)}">${t(s.kind)}: <b>${e(s.name)}</b>${s.rarity?` · ${e(s.rarity)}`:''}${s.rate!=null?` — ${e(s.rate)}%`:''}${s.samples?` (${e(s.samples)} ${t('samples')})`:''}<span class="tag">${t('st_'+s.status)}</span></li>`).join('')}</ul>`:`<p class="mut">${t('noData')}</p>`;
 const info=c=>`<p class="mut">${e(c.type)}${c.atk!=null?` · ATK ${e(c.atk)}`:''}${c.def!=null?` / DEF ${e(c.def)}`:''}</p><p>${e(ef(c))}</p><h3>${t('where')}</h3>${src(c)}`;
 
 function home(){$('#app').innerHTML=`<h1>${t('title')}</h1><p>${t('intro')}</p><ul><li>${t('f1')}</li><li>${t('f2')}</li><li>${t('f3')}</li></ul><a class="cta" href="#/cards">${t('cta')}</a><p class="note">${t('warn')}</p>`}
