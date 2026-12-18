@@ -1,0 +1,198 @@
+{
+ "A Bug's Duel": {
+  "how": "A Bug's Duel is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with a Tier 3 Slifer Red student, and it can also be unlocked regardless of the player's partner if they are Level 41 or higher. Each pack costs 125 DP and contains 5 cards. It seems this pack contains Insect-Type monsters.",
+  "cards": 55
+ },
+ "A Dragon's Tale": {
+  "how": "A Dragon's Tale is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Nightshroud or with a Tier 3 Ra Yellow student, and it can also be unlocked regardless of the player's partner if they are Level 42 or higher. Each pack costs 125 DP and contains 5 cards. It seems this pack contains Dragon-Type monsters.",
+  "cards": 66
+ },
+ "A Fresh, New Taste": {
+  "how": "A Fresh, New Taste is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Jaden Yuki , and it can also be unlocked regardless of the player's partner if they are Level 29 or higher. Each pack costs 100 DP and contains 5 cards. This pack looks like it has cards that Jaden has been using recently.",
+  "cards": 52
+ },
+ "A Gust of Wind": {
+  "how": "A Gust of Wind is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is only available for purchase on Thursdays. It will be unlocked for purchase on all days of the week if the player is Level 24 or higher. Each pack costs 100 DP and contains 5 cards. It seems this pack contains WIND monsters.",
+  "cards": 73
+ },
+ "A Maiden's Love": {
+  "how": "A Maiden's Love is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Blair Flannigan , and it can also be unlocked regardless of the player's partner if they are Level 33 or higher. Each pack costs 100 DP and contains 5 cards. This pack has cards with cute girls like Blair.",
+  "cards": 76
+ },
+ "Back for More": {
+  "how": "Back for More is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Camula , Abidos the Third or Kagemaru , and it can also be unlocked regardless of the player's partner if they are Level 36 or higher. Each pack costs 125 DP and contains 5 cards. It seems this pack contains Zombie-Type monsters. Creepy...",
+  "cards": 60
+ },
+ "Banner of Courage": {
+  "how": "Banner of Courage is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be available for purchase if the player clears the Can You Make 400 Friends? minigame, or if the player wins the Obelisk Blue Tournament. Each pack costs 150 DP and contains 5 cards. It seems this pack contains Warrior-Type monsters.",
+  "cards": 94
+ },
+ "Beginner Monsters": {
+  "how": "Beginner Monsters is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase since the beginning of the game. Each pack costs 50 DP and contains 5 cards. I recommend the monsters in this pack. This should be a good pack to start with.",
+  "cards": 68
+ },
+ "Beginner Spells": {
+  "how": "Beginner Spells is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase since the beginning of the game. Each pack costs 50 DP and contains 5 cards. The description says this pack contains Spell Cards for beginners.",
+  "cards": 55
+ },
+ "Beginner Traps": {
+  "how": "Beginner Traps is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase since the beginning of the game. Each pack costs 50 DP and contains 5 cards. The description says this pack contains Trap Cards for beginners.",
+  "cards": 70
+ },
+ "Celestial Sign": {
+  "how": "Celestial Sign is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Jasmine , Mindy or a Tier 3 female Obelisk Blue student, and it can also be unlocked regardless of the player's partner if they are Level 44 or higher. Each pack costs 125 DP and contains 5 cards. It seems this pack contains Fairy-Type monsters.",
+  "cards": 62
+ },
+ "Champion's Pack": {
+  "how": "Champion's Pack is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by performing UMD Recognition with Yu-Gi-Oh! GX Tag Force 2 , or by completing all Challenges. Each pack costs 50 DP and contains 5 cards. Cards in this pack are OCG/TCG cards that were released with the second Tag Force game, \" Arcana Force Ex - The Light Ruler \", and Game Original cards from the second game. Several of them were released in the OCG/TCG before this game's release, and now use their OCG/TCG effects.",
+  "cards": 43
+ },
+ "Checkered Flag 2": {
+  "how": "Checkered Flag 2 is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be unlocked for purchase by obtaining 90% of all cards in the game, by completing all Challenges, or if the player becomes Level 50. This pack contains all cards from all other packs in the game, as well as the cards that could be obtained from the previous game's Champion's Pack . When purchasing this pack, the player is more likely to obtain cards they have no copies of, and duplicates of cards that the player has the least amount of. Each pack costs 300 DP and contains 5 cards.",
+  "cards": 125
+ },
+ "Control Your Destiny": {
+  "how": "Control Your Destiny is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Aster Phoenix or Sartorius , and it can also be unlocked regardless of the player's partner if they are Level 37 or higher. Each pack costs 125 DP and contains 5 cards. This pack is a collection of cards that Aster uses.",
+  "cards": 90
+ },
+ "Creeping Darkness": {
+  "how": "Creeping Darkness is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is only available for purchase on Mondays. It will be unlocked for purchase on all days of the week if the player is Level 21 or higher. Each pack costs 100 DP and contains 5 cards. It seems this pack contains DARK monsters.",
+  "cards": 74
+ },
+ "Crush On You": {
+  "how": "Crush On You is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by performing UMD Recognition with Yu-Gi-Oh! GX Tag Force , or by completing all Challenges. Each pack costs 50 DP and contains 5 cards. Cards in this pack are Game Original cards from the first Tag Force game, the OCG/TCG \"Phantom Beast\" cards that were released with said game, Match Winners , and Psychic -Type monsters.",
+  "cards": 49
+ },
+ "Cyber Girl Rhapsody": {
+  "how": "Cyber Girl Rhapsody is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Alexis Rhodes , and it can also be unlocked regardless of the player's partner if they are Level 34 or higher. Each pack costs 100 DP and contains 5 cards. This pack is a collection of cards that Alexis uses.",
+  "cards": 66
+ },
+ "Don't Stop!": {
+  "how": "Don't Stop! is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with a Charisma character. It can also be unlocked regardless of the player's partner if the player has finished the storylines of all Tier 1 characters, or if they are Level 45 or higher. Each pack costs 150 DP and contains 5 cards. This pack looks like it contains powerful cards.",
+  "cards": 43
+ },
+ "Double Triple Destiny Draw": {
+  "how": "Double Triple Destiny Draw is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by obtaining the Golden Egg Sandwich at least once, or by winning the Championship Tournament during Sundays. Each pack costs 200 DP and contains 5 cards. If you buy this pack, maybe even Damon will show up...",
+  "cards": 70
+ },
+ "Dramatic a la carte": {
+  "how": "Dramatic a la carte is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be available for purchase if the player scores at least 100000 points in a single play session of the Survival Dodge Ball minigame, or if the player wins the Ra Yellow Tournament. Each pack costs 150 DP and contains 5 cards. Dramatic... A la carte... I have no clue what that means...",
+  "cards": 88
+ },
+ "Dueling with Fire": {
+  "how": "Dueling with Fire is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is only available for purchase on Tuesdays. It will be unlocked for purchase on all days of the week if the player is Level 22 or higher. Each pack costs 100 DP and contains 5 cards. It seems this pack contains PYRO monsters.",
+  "cards": 65
+ },
+ "Earthly Powers": {
+  "how": "Earthly Powers is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is only available for purchase on Saturdays. It will be unlocked for purchase on all days of the week if the player is Level 26 or higher. Each pack costs 100 DP and contains 5 cards. It seems this pack contains EARTH monsters.",
+  "cards": 88
+ },
+ "Expert Spells": {
+  "how": "Expert Spells is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by obtaining 50% of the cards from the Intermediate Spells pack. Each pack costs 150 DP and contains 5 cards. The description says this pack contains Spell Cards for experts.",
+  "cards": 59
+ },
+ "Expert Traps": {
+  "how": "Expert Traps is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by obtaining 50% of the cards from the Intermediate Traps pack. Each pack costs 150 DP and contains 5 cards. The description says this pack contains Trap Cards for experts.",
+  "cards": 86
+ },
+ "Initial Deck": {
+  "how": "The Initial Deck in Yu-Gi-Oh! GX Tag Force 3 is the Deck the player begins the game with.",
+  "cards": 39
+ },
+ "Intermediate Spells": {
+  "how": "Intermediate Spells is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by obtaining 50% of the cards from the Beginner Spells pack. Each pack costs 100 DP and contains 5 cards. It looks like this pack contains Field Spell Cards.",
+  "cards": 76
+ },
+ "Intermediate Traps": {
+  "how": "Intermediate Traps is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by obtaining 50% of the cards from the Beginner Traps pack. Each pack costs 100 DP and contains 5 cards. It looks like this pack has Traps that stay on the field.",
+  "cards": 73
+ },
+ "It's Fusion Time!": {
+  "how": "It's Fusion Time! is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by obtaining 50% of the cards from the Time to Gear Up pack. Each pack costs 150 DP and contains 5 cards. It seems this pack contains Fusion and Ritual Monsters.",
+  "cards": 68
+ },
+ "Light from Above": {
+  "how": "Light from Above is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is only available for purchase on Fridays. It will be unlocked for purchase on all days of the week if the player is Level 25 or higher. Each pack costs 100 DP and contains 5 cards. It seems this pack contains LIGHT monsters. I wonder if they glimmer like me.",
+  "cards": 82
+ },
+ "Machiner's Force": {
+  "how": "Machiner's Force is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Syrus Truesdale , and it can also be unlocked regardless of the player's partner if they are Level 30 or higher. Each pack costs 100 DP and contains 5 cards. This pack is a collection of cards that Syrus uses.",
+  "cards": 54
+ },
+ "Magic Carpet": {
+  "how": "Magic Carpet is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Dark Magician Girl or Yasmin , and it can also be unlocked regardless of the player's partner if they are Level 39 or higher. Each pack costs 125 DP and contains 5 cards. It seems this pack contains Spellcaster-Type monsters. Magic exists?",
+  "cards": 62
+ },
+ "Making the Team 1": {
+  "how": "Making the Team 1 is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase after finishing at least 1 storyline while the player's partner has less than 2 hearts fully filled up, or if the player is Level 27 or higher. Each pack costs 100 DP and contains 5 cards. You should buy this pack for Tag Duels.",
+  "cards": 94
+ },
+ "Making the Team 2": {
+  "how": "Making the Team 2 is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase after finishing at least 1 storyline while the player's partner has 2 or more hearts fully filled up, or if the player is Level 28 or higher. Each pack costs 100 DP and contains 5 cards. You should buy this pack for Tag Duels.",
+  "cards": 68
+ },
+ "Midday Constellation": {
+  "how": "Midday Constellation is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . This pack can be unlocked by entering the Konami Code (Tag Force 3); ↑ ↑ ↓ ↓ ← → ← → × ○ , while browsing packs in the shop. Each pack costs 573 DP and contains 5 cards. Most cards in this pack reference other properties of Konami. \" Big Wave Small Wave \" is included due to its Japanese name being Ōnami Konami .",
+  "cards": 40
+ },
+ "Ms. Dorothy's Special Pack": {
+  "how": "Ms. Dorothy's Special Pack is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be available for purchase if the player completed all Challenges, or if they finished the game with Dorothy as their partner. It can only be bought when Dorothy herself is at the counter. Each pack costs 200 DP and contains 5 cards.",
+  "cards": 52
+ },
+ "Ojama Strike": {
+  "how": "Ojama Strike is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Chazz Princeton , and it can also be unlocked regardless of the player's partner if they are Level 31 or higher. Each pack costs 100 DP and contains 5 cards. This pack is a collection of cards that Chazz uses.",
+  "cards": 60
+ },
+ "Over the Rainbow": {
+  "how": "Over the Rainbow is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Jesse Andersen , Adrian Gecko or Axel Brodie , and it can also be unlocked regardless of the player's partner if they are Level 38 or higher. Each pack costs 125 DP and contains 5 cards. This pack has cards that Jesse and the other new students use.",
+  "cards": 84
+ },
+ "Power of the Heroes": {
+  "how": "Power of the Heroes is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be available for purchase if the player wins the Slifer Red Tournament, scores at least 4500 points in a single play session of the Ball or Bread minigame, or if they finish the storylines of all Tier 1 characters. Each pack costs 150 DP and contains 5 cards. This pack is a collection of cards that Jaden uses.",
+  "cards": 85
+ },
+ "Raging Waters": {
+  "how": "Raging Waters is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is only available for purchase on Wednesdays. It will be unlocked for purchase on all days of the week if the player is Level 23 or higher. Each pack costs 100 DP and contains 5 cards. It seems this pack contains WATER monsters.",
+  "cards": 77
+ },
+ "Reserve Magic": {
+  "how": "Reserve Magic is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be available for purchase if the player scores at least 50000 points in a single play session of the Stones of Strategy minigame, or if the player wins the Ra Yellow Tournament. Each pack costs 150 DP and contains 5 cards. Cards that use counters... Is that like a kitchen counter?",
+  "cards": 59
+ },
+ "Rock-Solid Tactics": {
+  "how": "Rock-Solid Tactics is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Jim Crocodile Cook , and it can also be unlocked regardless of the player's partner if they are Level 40 or higher. Each pack costs 125 DP and contains 5 cards. It seems this pack contains Rock-Type monsters. It must be heavy!",
+  "cards": 52
+ },
+ "Sadie's Special Pack": {
+  "how": "Sadie's Special Pack is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be available for purchase if the player won the Obelisk Blue Tournament or if they finished the game with Sadie as their partner. It can only be bought when Sadie herself is at the counter. Each pack costs 200 DP and contains 5 cards.",
+  "cards": 53
+ },
+ "Simple is Best": {
+  "how": "Simple is Best is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Bastion Misawa , and it can also be unlocked regardless of the player's partner if they are Level 35 or higher. Each pack costs 50 DP and contains 10 cards. Other than \" The Unchosen One \", all cards in this pack are the same as those in the previous game's Simple is Best pack.",
+  "cards": 363
+ },
+ "Spice Up Your Deck": {
+  "how": "Spice Up Your Deck is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 .  It can be unlocked for purchase by winning the Championship Tournament during Sundays, by reaching at least Floor 50 in the Visitor from the Abyss minigame, or by finishing the storylines of all Tier 1 characters. Each pack costs 150 DP and contains 5 cards. This is a fun pack to buy!",
+  "cards": 101
+ },
+ "Technology Master": {
+  "how": "Technology Master is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Zane Truesdale , and it can also be unlocked regardless of the player's partner if they are Level 32 or higher. Each pack costs 100 DP and contains 5 cards. We've gathered Zane's cards for your enjoyment!",
+  "cards": 54
+ },
+ "Test of Luck": {
+  "how": "Test of Luck is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It will be available for purchase if the player scores at least 50000 points in a single play session of the Destiny Number 21 minigame, or if the player wins the Slifer Red Tournament. Each pack costs 150 DP and contains 5 cards. It seems this pack contains cards that test your luck.",
+  "cards": 51
+ },
+ "Time to Gear Up": {
+  "how": "Time to Gear Up is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It can be unlocked for purchase by obtaining 50% of the cards from the Beginner Monsters pack. Each pack costs 100 DP and contains 5 cards. It seems this pack contains Equip Spell Cards.",
+  "cards": 95
+ },
+ "Twilight Ruler": {
+  "how": "Twilight Ruler is a Booster Pack in Yu-Gi-Oh! GX Tag Force 3 . It is available for purchase while the player is partnered with Yubel or with a Tier 3 male Obelisk Blue student, and it can also be unlocked regardless of the player's partner if they are Level 43 or higher. Each pack costs 125 DP and contains 5 cards. It seems this pack contains Fiend-Type monsters. Oh... Scary.",
+  "cards": 78
+ },
+ "Visitor from the Abyss": {
+  "how": "The player can randomly obtain 1 of the following cards each time they finish the one-hundredth floor of the Visitor from the Abyss minigame.",
+  "cards": 5
+ }
+}

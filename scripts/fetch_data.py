@@ -14,7 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 API = "https://db.ygoprodeck.com/api/v7/cardinfo.php"
 
 ids = []
-for line in (ROOT / "data/card_ids.txt").read_text().splitlines():
+for line in (ROOT / "data/card_ids.txt").read_text(encoding="utf-8").splitlines():
     line = line.split("#")[0].strip()
     if line:
         ids.append(line)
@@ -22,7 +22,7 @@ sources = {}
 for fn in ("sources_packs.json", "sources.json"):  # buste importate + fonti manuali
     p = ROOT / "data" / fn
     if p.exists():
-        for k, v in json.loads(p.read_text()).items():
+        for k, v in json.loads(p.read_text(encoding="utf-8")).items():
             sources.setdefault(k, []).extend(v)
 (ROOT / "img").mkdir(exist_ok=True)
 
@@ -57,5 +57,5 @@ for i in range(0, len(ids), 50):
         })
     time.sleep(0.3)
 
-(ROOT / "data/cards.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
+(ROOT / "data/cards.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"{len(out)} carte scritte su {len(ids)} ID richiesti")

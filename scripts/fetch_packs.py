@@ -79,8 +79,8 @@ for t in titles:
     print(label, len(rows))
 
 d = ROOT / "data"
-(d / "sources_packs.json").write_text(json.dumps(sources, ensure_ascii=False, indent=1))
-(d / "packs.json").write_text(json.dumps(packs, ensure_ascii=False, indent=1))
-(d / "card_ids.txt").write_text("\n".join(sorted(sources, key=int)) + "\n")
-(d / "unresolved.txt").write_text("\n".join(sorted(unresolved)) + "\n")
+(d / "sources_packs.json").write_text(json.dumps(sources, ensure_ascii=False, indent=1), encoding="utf-8")
+(d / "packs.json").write_text(json.dumps(packs, ensure_ascii=False, indent=1), encoding="utf-8")
+(d / "card_ids.txt").write_text("\n".join(sorted(sources, key=int)) + "\n", encoding="utf-8")
+(d / "unresolved.txt").write_text("\n".join(sorted(unresolved)) + "\n", encoding="utf-8")
 print(f"{len(sources)} carte con busta, {len(unresolved)} nomi non risolti (vedi data/unresolved.txt)")
