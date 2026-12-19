@@ -57,5 +57,11 @@ for i in range(0, len(ids), 50):
         })
     time.sleep(0.3)
 
+ep = ROOT / "data/extra_cards.json"  # carte solo anime/videogioco, create da fetch_packs.py
+if ep.exists():
+    for card in json.loads(ep.read_text(encoding="utf-8")):
+        card["sources"] = sources.get(card["id"], [])
+        out.append(card)
+
 (ROOT / "data/cards.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"{len(out)} carte scritte su {len(ids)} ID richiesti")

@@ -7,7 +7,7 @@ Questo file viene aggiornato a ogni modifica del codice: stato, decisioni e cron
 | Fase | Stato |
 |---|---|
 | 1. Sito base (homepage, database carte griglia/lista, ricerca, filtri, scheda carta, IT/EN, segnaposto ban list e online) | Fatto. Provato in locale e online |
-| 2. Dati dell'originale (carte e buste da Yugipedia) | In corso. Script `fetch_packs.py` scritto, da provare sul tuo computer |
+| 2. Dati dell'originale (carte e buste da Yugipedia) | Import eseguito. 179 nomi non risolti in `data/unresolved.txt`, da controllare |
 | 2b. Drop dei duellanti | Da fare. Fonte non ancora trovata |
 | 3. Segnalazioni senza account GitHub | Fatto. Modulo Tally pubblicato e collegato alle schede (da provare online) |
 | 3b. Restyling grafico (stile Duel Academy) | Fatto. Home ed effetti approvati; scheda carta e sfondo rifatti nella v3, da provare |
@@ -47,7 +47,7 @@ Questo file viene aggiornato a ogni modifica del codice: stato, decisioni e cron
 
 ## Aggiornare i dati
 1. `pip install requests beautifulsoup4`
-2. `python scripts/fetch_packs.py` (crea elenco carte e associazione carta-busta; i nomi non trovati vanno in `data/unresolved.txt`).
+2. `python scripts/fetch_packs.py` (crea elenco carte e associazione carta-busta; i nomi non trovati vanno in `data/unresolved.txt`; correzioni a mano in `data/aliases.json`, formato `{"Nome su Yugipedia": "ID carta"}`). La prima volta scarica l'elenco completo delle carte e lo salva in `scripts/.cache/`.
 3. `python scripts/fetch_data.py` (crea `data/cards.json` e scarica le immagini).
 4. Fonti manuali, per esempio i duellanti, in `data/sources.json` (formato nel commento di `scripts/fetch_data.py`).
 5. Carica le modifiche su GitHub.
@@ -65,3 +65,8 @@ Questo file viene aggiornato a ogni modifica del codice: stato, decisioni e cron
 - 2026-12-18: corretto un errore della v3: la barra della percentuale usava la classe `bar`, la stessa della barra dei filtri, che per questo risultava nascosta. Ora la barra della percentuale si chiama `rbar`. Versione dei file `?v=5`.
 - 2026-12-18: sfondo ridisegnato: tre aloni più piccoli e definiti (erano troppo grandi e sfumati, e il movimento non si notava) con traiettoria più ampia. Rimosse le definizioni duplicate. Versione dei file `?v=6`.
 - 2026-12-18: sfondo reso statico (niente animazione, che stancava). Tre aloni più grandi ancorati agli angoli (blu in alto a sinistra, rosso in basso a destra, giallo in alto a destra), centro neutro per non disturbare la lettura, texture a righe diagonali molto leggera come nella home e versione più intensa per il tema scuro. Gli aloni non escono più dallo schermo. Versione dei file `?v=7`.
+- 2026-12-18: sfondo: aggiunto il quarto angolo (giallo in basso a sinistra, prima vuoto) e reso più presente il giallo, che essendo un colore chiaro appariva più debole di rosso e blu. Ora: blu in alto a sinistra, giallo in alto a destra e in basso a sinistra, rosso in basso a destra. Versione dei file `?v=8`.
+- 2026-12-19: import delle buste eseguito sul computer dell'utente (179 nomi non risolti). Aggiunta la paginazione dell'elenco carte (60 per pagina in griglia, 30 in lista) per evitare gli scatti con migliaia di carte; la pagina si azzera quando cambiano ricerca, filtri o vista. Versione dei file `?v=9`.
+- 2026-12-19: riconoscimento dei nomi più robusto in `fetch_packs.py`: scarica una sola volta tutte le carte e le confronta ignorando accenti, trattini, cancelletti e punteggiatura (risolve casi come "Jinzo 7" = "Jinzo #7", "Ally of Justice - Catastor", "Cú Chulainn"), poi prova il passcode da Yugipedia. Aggiunti `data/aliases.json` opzionale e `.gitignore`. Dopo la prima esecuzione i nomi non risolti erano 179, da rieseguire per vedere il nuovo risultato.
+- 2026-12-19: `fetch_packs.py` ora gestisce le risposte vuote o limitate di Yugipedia: controlla la risposta, riprova con pause crescenti (rispetta `Retry-After`), salva ogni risposta in `scripts/.cache/wiki/` così un nuovo lancio riparte da dove si era fermato, e a fine corsa elenca le pagine non scaricate.
+- 2026-12-19: dopo il secondo import restavano 54 nomi non trovati: sono in gran parte carte che esistono solo nell'anime o nei videogiochi. `fetch_packs.py` ora crea per ognuna una carta extra (`data/extra_cards.json`, id `tf3-<numero interno>`) con tipo, ATK/DEF e testo presi dalla pagina "(Tag Force 3)" di Yugipedia, e ne conserva le buste. Senza immagine mostrano il dorso di una carta. La scheda carta indica la fonte dei dati. `unresolved.txt` ora elenca solo i nomi senza pagina su Yugipedia. Versione dei file `?v=10`.

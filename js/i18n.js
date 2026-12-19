@@ -1,6 +1,6 @@
 // Testi del sito in italiano (it) e inglese (en)
 const T={
-it:{effect:'Effetto',related:'Carte con la stessa fonte',h1a:'Trova ogni carta di',h1b:'TAG FORCE GX',sCards:'carte',sPacks:'buste',sDuel:'duellanti',tPack:'Esplora le buste',tPackD:'Scopri cosa contiene ogni busta.',tDuel:'Caccia ai duellanti',tDuelD:'Chi droppa quale carta.',tRep:'Aiutaci con i dati',tRepD:'Segnala dove hai trovato una carta.',cotd:'Carta del giorno',home:'Home',cards:'Carte',ban:'Ban list',online:'Online',
+it:{dataFrom:'Dati della carta da',pages:'Pagine',effect:'Effetto',related:'Carte con la stessa fonte',h1a:'Trova ogni carta di',h1b:'TAG FORCE GX',sCards:'carte',sPacks:'buste',sDuel:'duellanti',tPack:'Esplora le buste',tPackD:'Scopri cosa contiene ogni busta.',tDuel:'Caccia ai duellanti',tDuelD:'Chi droppa quale carta.',tRep:'Aiutaci con i dati',tRepD:'Segnala dove hai trovato una carta.',cotd:'Carta del giorno',home:'Home',cards:'Carte',ban:'Ban list',online:'Online',
 title:'Quali carte ci sono in TAG FORCE GX e dove trovarle',
 intro:'Database non ufficiale del remake di Yu-Gi-Oh! GX Tag Force 3: cerca una carta e scopri in quale busta o da quale duellante si ottiene.',
 f1:'Cerca e filtra per nome, tipo, busta o duellante.',f2:'Vista a griglia o a lista.',f3:'Segnala dove hai trovato una carta: i dati migliorano con il contributo di tutti.',
@@ -10,7 +10,7 @@ grid:'Griglia',list:'Lista',open:'Apri la scheda',where:'Dove si ottiene',sample
 st_original:'dall’originale, da verificare',st_verified:'verificato nel remake',st_demo:'dato dimostrativo',back:'Torna alle carte',report:'Segnala una fonte per questa carta',notFound:'Carta non trovata.',
 soon:'In arrivo dopo l’uscita del gioco.',banTxt:'Qui ci sarà la lista delle carte vietate, limitate e semi-limitate del gioco.',onlineTxt:'Qui ci saranno i mazzi online più usati, inviati dalla community.',
 fan:'Sito non ufficiale. Yu-Gi-Oh! e le relative carte sono marchi di Konami. Dati sulle buste da Yugipedia (CC BY-SA).',err:'Impossibile caricare i dati. Apri il sito da GitHub Pages o da un server locale.'},
-en:{effect:'Effect',related:'Cards from the same source',h1a:'Find every card in',h1b:'TAG FORCE GX',sCards:'cards',sPacks:'packs',sDuel:'duelists',tPack:'Explore packs',tPackD:'See what each pack contains.',tDuel:'Hunt duelists',tDuelD:'Who drops which card.',tRep:'Help with the data',tRepD:'Report where you found a card.',cotd:'Card of the day',home:'Home',cards:'Cards',ban:'Ban list',online:'Online',
+en:{dataFrom:'Card data from',pages:'Pages',effect:'Effect',related:'Cards from the same source',h1a:'Find every card in',h1b:'TAG FORCE GX',sCards:'cards',sPacks:'packs',sDuel:'duelists',tPack:'Explore packs',tPackD:'See what each pack contains.',tDuel:'Hunt duelists',tDuelD:'Who drops which card.',tRep:'Help with the data',tRepD:'Report where you found a card.',cotd:'Card of the day',home:'Home',cards:'Cards',ban:'Ban list',online:'Online',
 title:'Which cards are in TAG FORCE GX and where to find them',
 intro:'Unofficial database for the Yu-Gi-Oh! GX Tag Force 3 remake: look up a card and see which pack or duelist it comes from.',
 f1:'Search and filter by name, type, pack or duelist.',f2:'Grid or list view.',f3:'Report where you found a card: the data improves with everyone’s help.',

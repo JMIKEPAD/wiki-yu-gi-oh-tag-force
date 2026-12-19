@@ -309,6 +309,16 @@
    "rarity": "Common"
   }
  ],
+ "3134241": [
+  {
+   "kind": "pack",
+   "name": "A Bug's Duel",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "41762634": [
   {
    "kind": "pack",
@@ -559,6 +569,16 @@
    "rarity": "Ultra"
   }
  ],
+ "99267150": [
+  {
+   "kind": "pack",
+   "name": "A Dragon's Tale",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
  "96005454": [
   {
    "kind": "pack",
@@ -770,6 +790,16 @@
   }
  ],
  "84914462": [
+  {
+   "kind": "pack",
+   "name": "A Dragon's Tale",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "11901678": [
   {
    "kind": "pack",
    "name": "A Dragon's Tale",
@@ -1031,6 +1061,16 @@
    "rarity": "Common"
   }
  ],
+ "90660762": [
+  {
+   "kind": "pack",
+   "name": "A Dragon's Tale",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "23303072": [
   {
    "kind": "pack",
@@ -1061,7 +1101,37 @@
    "rarity": "Common"
   }
  ],
+ "11125718": [
+  {
+   "kind": "pack",
+   "name": "A Dragon's Tale",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "25236056": [
+  {
+   "kind": "pack",
+   "name": "A Dragon's Tale",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "36262024": [
+  {
+   "kind": "pack",
+   "name": "A Dragon's Tale",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "74677422": [
   {
    "kind": "pack",
    "name": "A Dragon's Tale",
@@ -1937,6 +2007,16 @@
    "rarity": "Rare"
   }
  ],
+ "17658803": [
+  {
+   "kind": "pack",
+   "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
  "51371017": [
   {
    "kind": "pack",
@@ -2037,6 +2117,16 @@
    "rarity": "Common"
   }
  ],
+ "77207191": [
+  {
+   "kind": "pack",
+   "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "28470714": [
   {
    "kind": "pack",
@@ -2116,6 +2206,16 @@
   }
  ],
  "59235795": [
+  {
+   "kind": "pack",
+   "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "17573739": [
   {
    "kind": "pack",
    "name": "A Gust of Wind",
@@ -2321,6 +2421,24 @@
    "rarity": "Common"
   }
  ],
+ "95443805": [
+  {
+   "kind": "pack",
+   "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "73001017": [
   {
    "kind": "pack",
@@ -2335,6 +2453,24 @@
   {
    "kind": "pack",
    "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "22837504": [
+  {
+   "kind": "pack",
+   "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
    "rate": null,
    "samples": 0,
    "status": "original",
@@ -2381,6 +2517,24 @@
    "rarity": "Common"
   }
  ],
+ "69448290": [
+  {
+   "kind": "pack",
+   "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "71283180": [
   {
    "kind": "pack",
@@ -2415,6 +2569,24 @@
   {
    "kind": "pack",
    "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "92933195": [
+  {
+   "kind": "pack",
+   "name": "A Gust of Wind",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
    "rate": null,
    "samples": 0,
    "status": "original",
@@ -2718,6 +2890,16 @@
   }
  ],
  "98666339": [
+  {
+   "kind": "pack",
+   "name": "A Maiden's Love",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "84916669": [
   {
    "kind": "pack",
    "name": "A Maiden's Love",
@@ -3358,6 +3540,16 @@
   }
  ],
  "85684223": [
+  {
+   "kind": "pack",
+   "name": "Back for More",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "56387350": [
   {
    "kind": "pack",
    "name": "Back for More",
@@ -4023,6 +4215,16 @@
    "rarity": "Rare"
   }
  ],
+ "6967870": [
+  {
+   "kind": "pack",
+   "name": "Banner of Courage",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
  "37043180": [
   {
    "kind": "pack",
@@ -4191,6 +4393,16 @@
    "samples": 0,
    "status": "original",
    "rarity": "1"
+  }
+ ],
+ "6150044": [
+  {
+   "kind": "pack",
+   "name": "Banner of Courage",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
   }
  ],
  "48365709": [
@@ -4706,6 +4918,16 @@
   }
  ],
  "61405855": [
+  {
+   "kind": "pack",
+   "name": "Banner of Courage",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "85255550": [
   {
    "kind": "pack",
    "name": "Banner of Courage",
@@ -5775,6 +5997,16 @@
    "rarity": "Common"
   }
  ],
+ "52105192": [
+  {
+   "kind": "pack",
+   "name": "Beginner Spells",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "25880422": [
   {
    "kind": "pack",
@@ -5856,6 +6088,16 @@
   }
  ],
  "82828051": [
+  {
+   "kind": "pack",
+   "name": "Beginner Spells",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "56606928": [
   {
    "kind": "pack",
    "name": "Beginner Spells",
@@ -7491,6 +7733,16 @@
    "rarity": "Super"
   }
  ],
+ "72321198": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
  "23846921": [
   {
    "kind": "pack",
@@ -7512,6 +7764,36 @@
   }
  ],
  "37812118": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "77235086": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "39618799": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "3629090": [
   {
    "kind": "pack",
    "name": "Champion's Pack",
@@ -7562,6 +7844,16 @@
   }
  ],
  "73206827": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "52768390": [
   {
    "kind": "pack",
    "name": "Champion's Pack",
@@ -7831,6 +8123,16 @@
    "rarity": "Common"
   }
  ],
+ "38289717": [
+  {
+   "kind": "pack",
+   "name": "Checkered Flag 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "46696593": [
   {
    "kind": "pack",
@@ -7882,6 +8184,16 @@
   }
  ],
  "28593363": [
+  {
+   "kind": "pack",
+   "name": "Checkered Flag 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "85448931": [
   {
    "kind": "pack",
    "name": "Checkered Flag 2",
@@ -8421,7 +8733,37 @@
    "rarity": "Common"
   }
  ],
+ "56342351": [
+  {
+   "kind": "pack",
+   "name": "Checkered Flag 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "92731455": [
+  {
+   "kind": "pack",
+   "name": "Checkered Flag 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "68516705": [
+  {
+   "kind": "pack",
+   "name": "Checkered Flag 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "83464209": [
   {
    "kind": "pack",
    "name": "Checkered Flag 2",
@@ -8671,6 +9013,16 @@
    "rarity": "Common"
   }
  ],
+ "29172562": [
+  {
+   "kind": "pack",
+   "name": "Checkered Flag 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "33951077": [
   {
    "kind": "pack",
@@ -8792,6 +9144,16 @@
   }
  ],
  "93343894": [
+  {
+   "kind": "pack",
+   "name": "Checkered Flag 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "87796900": [
   {
    "kind": "pack",
    "name": "Checkered Flag 2",
@@ -10191,6 +10553,16 @@
    "rarity": "Common"
   }
  ],
+ "32809211": [
+  {
+   "kind": "pack",
+   "name": "Creeping Darkness",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "45452224": [
   {
    "kind": "pack",
@@ -10232,6 +10604,16 @@
   }
  ],
  "72657739": [
+  {
+   "kind": "pack",
+   "name": "Creeping Darkness",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "48948935": [
   {
    "kind": "pack",
    "name": "Creeping Darkness",
@@ -10439,6 +10821,36 @@
    "samples": 0,
    "status": "original",
    "rarity": "Common"
+  }
+ ],
+ "6500778": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "7622360": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "42502956": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
   }
  ],
  "501000002": [
@@ -10879,6 +11291,16 @@
    "rarity": "Super"
   }
  ],
+ "57579381": [
+  {
+   "kind": "pack",
+   "name": "Cyber Girl Rhapsody",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
  "62420419": [
   {
    "kind": "pack",
@@ -11020,6 +11442,16 @@
   }
  ],
  "50140163": [
+  {
+   "kind": "pack",
+   "name": "Cyber Girl Rhapsody",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "91869203": [
   {
    "kind": "pack",
    "name": "Cyber Girl Rhapsody",
@@ -11229,6 +11661,16 @@
    "rarity": "Common"
   }
  ],
+ "30532390": [
+  {
+   "kind": "pack",
+   "name": "Cyber Girl Rhapsody",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "75782277": [
   {
    "kind": "pack",
@@ -11280,6 +11722,16 @@
   }
  ],
  "32751480": [
+  {
+   "kind": "pack",
+   "name": "Cyber Girl Rhapsody",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "67316075": [
   {
    "kind": "pack",
    "name": "Cyber Girl Rhapsody",
@@ -11410,6 +11862,16 @@
   }
  ],
  "97077563": [
+  {
+   "kind": "pack",
+   "name": "Don't Stop!",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "29762407": [
   {
    "kind": "pack",
    "name": "Don't Stop!",
@@ -11630,6 +12092,16 @@
   }
  ],
  "41482598": [
+  {
+   "kind": "pack",
+   "name": "Don't Stop!",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "89194033": [
   {
    "kind": "pack",
    "name": "Don't Stop!",
@@ -12319,6 +12791,16 @@
    "rarity": "Common"
   }
  ],
+ "80863132": [
+  {
+   "kind": "pack",
+   "name": "Double Triple Destiny Draw",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "68304813": [
   {
    "kind": "pack",
@@ -12370,6 +12852,16 @@
   }
  ],
  "69724380": [
+  {
+   "kind": "pack",
+   "name": "Double Triple Destiny Draw",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "87148330": [
   {
    "kind": "pack",
    "name": "Double Triple Destiny Draw",
@@ -13109,6 +13601,16 @@
    "rarity": "Common"
   }
  ],
+ "96677818": [
+  {
+   "kind": "pack",
+   "name": "Dramatic a la carte",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "91078716": [
   {
    "kind": "pack",
@@ -13685,6 +14187,26 @@
    "rarity": "Common"
   }
  ],
+ "5388481": [
+  {
+   "kind": "pack",
+   "name": "Dueling with Fire",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "78861134": [
+  {
+   "kind": "pack",
+   "name": "Dueling with Fire",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "50045299": [
   {
    "kind": "pack",
@@ -13779,6 +14301,24 @@
   {
    "kind": "pack",
    "name": "Dueling with Fire",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "53714009": [
+  {
+   "kind": "pack",
+   "name": "Dueling with Fire",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
    "rate": null,
    "samples": 0,
    "status": "original",
@@ -14273,6 +14813,24 @@
    "rarity": "Common"
   }
  ],
+ "53388413": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "39303359": [
   {
    "kind": "pack",
@@ -14559,6 +15117,46 @@
    "rarity": "Common"
   }
  ],
+ "96384007": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "58054262": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "23782705": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "60999392": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "60102563": [
   {
    "kind": "pack",
@@ -14580,6 +15178,16 @@
   }
  ],
  "22512237": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "45688586": [
   {
    "kind": "pack",
    "name": "Earthly Powers",
@@ -14687,6 +15295,16 @@
    "rarity": "Common"
   }
  ],
+ "41753322": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "87685879": [
   {
    "kind": "pack",
@@ -14778,6 +15396,42 @@
   }
  ],
  "53100061": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "96099959": [
+  {
+   "kind": "pack",
+   "name": "Earthly Powers",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "26993374": [
   {
    "kind": "pack",
    "name": "Earthly Powers",
@@ -14972,6 +15626,16 @@
   }
  ],
  "85852291": [
+  {
+   "kind": "pack",
+   "name": "Expert Spells",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "27827272": [
   {
    "kind": "pack",
    "name": "Expert Spells",
@@ -15192,6 +15856,16 @@
   }
  ],
  "63995093": [
+  {
+   "kind": "pack",
+   "name": "Expert Spells",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "22610082": [
   {
    "kind": "pack",
    "name": "Expert Spells",
@@ -15629,6 +16303,16 @@
    "rarity": "Common"
   }
  ],
+ "9287078": [
+  {
+   "kind": "pack",
+   "name": "Expert Traps",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "99788587": [
   {
    "kind": "pack",
@@ -15716,6 +16400,16 @@
   }
  ],
  "93747864": [
+  {
+   "kind": "pack",
+   "name": "Expert Traps",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "21007444": [
   {
    "kind": "pack",
    "name": "Expert Traps",
@@ -15865,7 +16559,27 @@
    "rarity": "Common"
   }
  ],
+ "21840375": [
+  {
+   "kind": "pack",
+   "name": "Expert Traps",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "57384901": [
+  {
+   "kind": "pack",
+   "name": "Expert Traps",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "55948544": [
   {
    "kind": "pack",
    "name": "Expert Traps",
@@ -16241,6 +16955,32 @@
    "rarity": "Common"
   }
  ],
+ "23115241": [
+  {
+   "kind": "pack",
+   "name": "Initial Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "1"
+  },
+  {
+   "kind": "pack",
+   "name": "Making the Team 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "89698120": [
   {
    "kind": "pack",
@@ -16257,6 +16997,24 @@
    "samples": 0,
    "status": "original",
    "rarity": "Rare"
+  }
+ ],
+ "23093604": [
+  {
+   "kind": "pack",
+   "name": "Initial Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "1"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
   }
  ],
  "10012614": [
@@ -18277,6 +19035,16 @@
    "rarity": "Common"
   }
  ],
+ "30451366": [
+  {
+   "kind": "pack",
+   "name": "It's Fusion Time!",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "27581098": [
   {
    "kind": "pack",
@@ -18758,6 +19526,16 @@
   }
  ],
  "16255442": [
+  {
+   "kind": "pack",
+   "name": "Light from Above",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "82878489": [
   {
    "kind": "pack",
    "name": "Light from Above",
@@ -19253,6 +20031,24 @@
    "rarity": "Common"
   }
  ],
+ "85754829": [
+  {
+   "kind": "pack",
+   "name": "Light from Above",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "11159464": [
   {
    "kind": "pack",
@@ -19272,6 +20068,24 @@
   }
  ],
  "57543573": [
+  {
+   "kind": "pack",
+   "name": "Light from Above",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "84932271": [
   {
    "kind": "pack",
    "name": "Light from Above",
@@ -19461,6 +20275,132 @@
    "rarity": "Common"
   }
  ],
+ "26593852": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "45586855": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "25771826": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "19204398": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "52265835": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "85876417": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "22371016": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "98927491": [
   {
    "kind": "pack",
@@ -19472,6 +20412,16 @@
   }
  ],
  "36378213": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "73333463": [
   {
    "kind": "pack",
    "name": "Machiner's Force",
@@ -19541,6 +20491,16 @@
    "rarity": "Common"
   }
  ],
+ "82556058": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "28002611": [
   {
    "kind": "pack",
@@ -19597,6 +20557,16 @@
    "rarity": "Common"
   }
  ],
+ "79853073": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "25769732": [
   {
    "kind": "pack",
@@ -19626,6 +20596,16 @@
   }
  ],
  "89222931": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "96938777": [
   {
    "kind": "pack",
    "name": "Machiner's Force",
@@ -20456,6 +21436,16 @@
   }
  ],
  "73915051": [
+  {
+   "kind": "pack",
+   "name": "Making the Team 1",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "423585": [
   {
    "kind": "pack",
    "name": "Making the Team 1",
@@ -21485,6 +22475,16 @@
    "rarity": "Rare"
   }
  ],
+ "10789972": [
+  {
+   "kind": "pack",
+   "name": "Making the Team 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
  "31476755": [
   {
    "kind": "pack",
@@ -21714,6 +22714,16 @@
   }
  ],
  "58831685": [
+  {
+   "kind": "pack",
+   "name": "Making the Team 2",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "38445524": [
   {
    "kind": "pack",
    "name": "Making the Team 2",
@@ -22053,6 +23063,16 @@
    "rarity": "Rare"
   }
  ],
+ "14148099": [
+  {
+   "kind": "pack",
+   "name": "Midday Constellation",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
  "66947414": [
   {
    "kind": "pack",
@@ -22264,6 +23284,26 @@
   }
  ],
  "16222645": [
+  {
+   "kind": "pack",
+   "name": "Midday Constellation",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "11760174": [
+  {
+   "kind": "pack",
+   "name": "Midday Constellation",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "77379481": [
   {
    "kind": "pack",
    "name": "Midday Constellation",
@@ -23353,6 +24393,16 @@
    "rarity": "Common"
   }
  ],
+ "46571052": [
+  {
+   "kind": "pack",
+   "name": "Ojama Strike",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "51638941": [
   {
    "kind": "pack",
@@ -23794,6 +24844,16 @@
   }
  ],
  "21698716": [
+  {
+   "kind": "pack",
+   "name": "Over the Rainbow",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "11136371": [
   {
    "kind": "pack",
    "name": "Over the Rainbow",
@@ -24863,7 +25923,7 @@
    "rarity": "Common"
   }
  ],
- "191749": [
+ "18482473": [
   {
    "kind": "pack",
    "name": "Power of the Heroes",
@@ -25497,6 +26557,24 @@
    "rarity": "Common"
   }
  ],
+ "30276969": [
+  {
+   "kind": "pack",
+   "name": "Raging Waters",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "21558682": [
   {
    "kind": "pack",
@@ -25591,6 +26669,24 @@
   {
    "kind": "pack",
    "name": "Raging Waters",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "23950192": [
+  {
+   "kind": "pack",
+   "name": "Raging Waters",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
    "rate": null,
    "samples": 0,
    "status": "original",
@@ -26326,6 +27422,16 @@
   }
  ],
  "15013468": [
+  {
+   "kind": "pack",
+   "name": "Rock-Solid Tactics",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "14258627": [
   {
    "kind": "pack",
    "name": "Rock-Solid Tactics",
@@ -27335,7 +28441,7 @@
    "rarity": "Common"
   }
  ],
- "56260110": [
+ "63223467": [
   {
    "kind": "pack",
    "name": "Sadie's Special Pack",
@@ -28215,6 +29321,16 @@
    "rarity": "Common"
   }
  ],
+ "37160778": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "81563416": [
   {
    "kind": "pack",
@@ -28236,6 +29352,26 @@
   }
  ],
  "77456781": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "68870276": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "2863439": [
   {
    "kind": "pack",
    "name": "Simple is Best",
@@ -28316,6 +29452,16 @@
   }
  ],
  "5628232": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "68638985": [
   {
    "kind": "pack",
    "name": "Simple is Best",
@@ -28795,6 +29941,16 @@
    "rarity": "Common"
   }
  ],
+ "20541432": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "1929294": [
   {
    "kind": "pack",
@@ -29135,6 +30291,16 @@
    "rarity": "Common"
   }
  ],
+ "75499502": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "50176820": [
   {
    "kind": "pack",
@@ -29425,6 +30591,36 @@
    "rarity": "Common"
   }
  ],
+ "61454890": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "1761063": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "43352213": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "90963488": [
   {
    "kind": "pack",
@@ -29506,6 +30702,16 @@
   }
  ],
  "2971090": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "27324313": [
   {
    "kind": "pack",
    "name": "Simple is Best",
@@ -29656,6 +30862,26 @@
   }
  ],
  "65570596": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "68846917": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "62193699": [
   {
    "kind": "pack",
    "name": "Simple is Best",
@@ -29986,6 +31212,16 @@
   }
  ],
  "54615781": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "90908427": [
   {
    "kind": "pack",
    "name": "Simple is Best",
@@ -30485,7 +31721,37 @@
    "rarity": "Common"
   }
  ],
+ "60589682": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "29692206": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "57305373": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "56789759": [
   {
    "kind": "pack",
    "name": "Simple is Best",
@@ -30665,6 +31931,16 @@
    "rarity": "Common"
   }
  ],
+ "57405307": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "42418084": [
   {
    "kind": "pack",
@@ -30825,6 +32101,26 @@
    "rarity": "Ultra"
   }
  ],
+ "59482302": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "89386122": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "15471265": [
   {
    "kind": "pack",
@@ -30836,6 +32132,16 @@
   }
  ],
  "96565487": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "60161788": [
   {
    "kind": "pack",
    "name": "Spice Up Your Deck",
@@ -30903,6 +32209,16 @@
    "rarity": "Common"
   }
  ],
+ "89086566": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "52875873": [
   {
    "kind": "pack",
@@ -30915,6 +32231,24 @@
   {
    "kind": "pack",
    "name": "Technology Master",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "47217354": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  },
+  {
+   "kind": "pack",
+   "name": "Twilight Ruler",
    "rate": null,
    "samples": 0,
    "status": "original",
@@ -30953,6 +32287,26 @@
   {
    "kind": "pack",
    "name": "Twilight Ruler",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "95621257": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "28332833": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
    "rate": null,
    "samples": 0,
    "status": "original",
@@ -31039,7 +32393,27 @@
    "rarity": "Common"
   }
  ],
+ "21615956": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "47421985": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "92065772": [
   {
    "kind": "pack",
    "name": "Spice Up Your Deck",
@@ -31198,6 +32572,16 @@
   }
  ],
  "46195773": [
+  {
+   "kind": "pack",
+   "name": "Spice Up Your Deck",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "29054481": [
   {
    "kind": "pack",
    "name": "Spice Up Your Deck",
@@ -31398,6 +32782,16 @@
   }
  ],
  "3019642": [
+  {
+   "kind": "pack",
+   "name": "Technology Master",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "45064756": [
   {
    "kind": "pack",
    "name": "Technology Master",
@@ -33075,6 +34469,16 @@
    "rarity": "Common"
   }
  ],
+ "43378048": [
+  {
+   "kind": "pack",
+   "name": "Twilight Ruler",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
  "93709215": [
   {
    "kind": "pack",
@@ -33275,6 +34679,16 @@
    "rarity": "Rare"
   }
  ],
+ "7623640": [
+  {
+   "kind": "pack",
+   "name": "Twilight Ruler",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
  "31829185": [
   {
    "kind": "pack",
@@ -33306,6 +34720,16 @@
   }
  ],
  "85306040": [
+  {
+   "kind": "pack",
+   "name": "Twilight Ruler",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "87917187": [
   {
    "kind": "pack",
    "name": "Twilight Ruler",
@@ -33436,6 +34860,16 @@
   }
  ],
  "66712593": [
+  {
+   "kind": "pack",
+   "name": "Twilight Ruler",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "21672573": [
   {
    "kind": "pack",
    "name": "Twilight Ruler",
@@ -33695,6 +35129,16 @@
    "rarity": "Common"
   }
  ],
+ "15653824": [
+  {
+   "kind": "pack",
+   "name": "Twilight Ruler",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
  "76297408": [
   {
    "kind": "pack",
@@ -33775,6 +35219,16 @@
    "rarity": "1"
   }
  ],
+ "80831721": [
+  {
+   "kind": "pack",
+   "name": "Visitor from the Abyss",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "1"
+  }
+ ],
  "12580477": [
   {
    "kind": "pack",
@@ -33803,6 +35257,526 @@
    "samples": 0,
    "status": "original",
    "rarity": "1"
+  }
+ ],
+ "tf3-5182": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3786": [
+  {
+   "kind": "pack",
+   "name": "Raging Waters",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "tf3-6959": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3782": [
+  {
+   "kind": "pack",
+   "name": "Time to Gear Up",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-3784": [
+  {
+   "kind": "pack",
+   "name": "Intermediate Traps",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-3783": [
+  {
+   "kind": "pack",
+   "name": "Intermediate Traps",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-3781": [
+  {
+   "kind": "pack",
+   "name": "Time to Gear Up",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-3749": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3754": [
+  {
+   "kind": "pack",
+   "name": "Power of the Heroes",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "tf3-3745": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3741": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3758": [
+  {
+   "kind": "pack",
+   "name": "Over the Rainbow",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-5178": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3769": [
+  {
+   "kind": "pack",
+   "name": "Magic Carpet",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-5187": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3770": [
+  {
+   "kind": "pack",
+   "name": "Magic Carpet",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-5184": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-5183": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-5179": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3759": [
+  {
+   "kind": "pack",
+   "name": "Control Your Destiny",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-5172": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-5171": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3744": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3771": [
+  {
+   "kind": "pack",
+   "name": "Over the Rainbow",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-5174": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3767": [
+  {
+   "kind": "pack",
+   "name": "Over the Rainbow",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-5180": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-5173": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3723": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3762": [
+  {
+   "kind": "pack",
+   "name": "Machiner's Force",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "tf3-3738": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-7993": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "tf3-3746": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-7263": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-7253": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3788": [
+  {
+   "kind": "pack",
+   "name": "Intermediate Spells",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "tf3-3761": [
+  {
+   "kind": "pack",
+   "name": "Ojama Strike",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-5176": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3768": [
+  {
+   "kind": "pack",
+   "name": "Over the Rainbow",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-3743": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3750": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3734": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-5175": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "tf3-3731": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3753": [
+  {
+   "kind": "pack",
+   "name": "A Fresh, New Taste",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
+  }
+ ],
+ "tf3-3730": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3732": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-3773": [
+  {
+   "kind": "pack",
+   "name": "Simple is Best",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "tf3-3740": [
+  {
+   "kind": "pack",
+   "name": "Champion's Pack",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Super"
+  }
+ ],
+ "tf3-7992": [
+  {
+   "kind": "pack",
+   "name": "Crush On You",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Common"
+  }
+ ],
+ "tf3-3772": [
+  {
+   "kind": "pack",
+   "name": "Over the Rainbow",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Ultra"
+  }
+ ],
+ "tf3-3766": [
+  {
+   "kind": "pack",
+   "name": "Expert Traps",
+   "rate": null,
+   "samples": 0,
+   "status": "original",
+   "rarity": "Rare"
   }
  ]
 }

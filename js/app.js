@@ -1,5 +1,5 @@
 const FORM='https://tally.so/r/OQPYzk'; // modulo Tally per le segnalazioni (senza account)
-let L='en',D=[],S={q:'',ty:'',sr:'',nm:'',v:'grid'};
+let L='en',D=[],S={q:'',ty:'',sr:'',nm:'',v:'grid',p:1};
 try{L=localStorage.getItem('lang')||((navigator.language||'').slice(0,2)==='it'?'it':'en')}catch(x){}
 const $=s=>document.querySelector(s);
 const e=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -31,12 +31,12 @@ function cardsPage(){
  <select id="sr" aria-label="${t('allSrc')}">${[['','allSrc'],['pack','pack'],['duelist','duelist'],['none','noSrc']].map(([v,k])=>`<option value="${v}" ${v===S.sr?'selected':''}>${t(k)}</option>`).join('')}</select>
  <select id="nm" aria-label="${t('allNames')}">${opt(names,S.nm,t('allNames'))}</select>
  <button id="vg" class="${S.v==='grid'?'on':''}">${t('grid')}</button><button id="vl" class="${S.v==='list'?'on':''}">${t('list')}</button></div><p id="cnt" class="mut"></p><div id="res"></div>`;
- $('#q').oninput=x=>{S.q=x.target.value;res()};
- $('#ty').onchange=x=>{S.ty=x.target.value;res()};
- $('#sr').onchange=x=>{S.sr=x.target.value;res()};
- $('#nm').onchange=x=>{S.nm=x.target.value;res()};
- $('#vg').onclick=()=>{S.v='grid';cardsPage()};
- $('#vl').onclick=()=>{S.v='list';cardsPage()};
+ $('#q').oninput=x=>{S.q=x.target.value;S.p=1;res()};
+ $('#ty').onchange=x=>{S.ty=x.target.value;S.p=1;res()};
+ $('#sr').onchange=x=>{S.sr=x.target.value;S.p=1;res()};
+ $('#nm').onchange=x=>{S.nm=x.target.value;S.p=1;res()};
+ $('#vg').onclick=()=>{S.v='grid';S.p=1;cardsPage()};
+ $('#vl').onclick=()=>{S.v='list';S.p=1;cardsPage()};
  res(true);
 }
 function res(first){
@@ -44,9 +44,12 @@ function res(first){
  const r=D.filter(c=>{const s=c.sources||[];
   return (!S.ty||c.type===S.ty)&&(!S.sr||(S.sr==='none'?!s.length:s.some(x=>x.kind===S.sr)))&&(!S.nm||s.some(x=>x.name===S.nm))&&
   (!q||(c.name.en+' '+(c.name.it||'')+' '+ef(c)).toLowerCase().includes(q))});
+ const PS=S.v==='grid'?60:30,n=Math.max(1,Math.ceil(r.length/PS));S.p=Math.min(S.p||1,n);const v=r.slice((S.p-1)*PS,S.p*PS);
  $('#cnt').textContent=r.length+' / '+D.length;
- $('#res').innerHTML=S.v==='grid'?`<div class="grid${first?' fresh':''}">${r.map((c,i)=>`<a class="c" style="--i:${Math.min(i,30)}" href="#/card/${e(c.id)}">${im(c)}<span>${e(nm(c))}</span></a>`).join('')}</div>`
-  :r.map(c=>`<details><summary>${im(c)}<b>${e(nm(c))}</b></summary><div>${info(c)}<a href="#/card/${e(c.id)}">${t('open')}</a></div></details>`).join('');
+ $('#res').innerHTML=S.v==='grid'?`<div class="grid${first?' fresh':''}">${v.map((c,i)=>`<a class="c" style="--i:${Math.min(i,30)}" href="#/card/${e(c.id)}">${im(c)}<span>${e(nm(c))}</span></a>`).join('')}</div>`
+  :v.map(c=>`<details><summary>${im(c)}<b>${e(nm(c))}</b></summary><div>${info(c)}<a href="#/card/${e(c.id)}">${t('open')}</a></div></details>`).join('');
+ $('#res').insertAdjacentHTML('beforeend',pager(S.p,n));
+ document.querySelectorAll('.pg[data-p]').forEach(b=>b.onclick=()=>{S.p=+b.dataset.p;res(true);window.scrollTo({top:0})});
 }
 function cardPage(id){
  const c=D.find(x=>String(x.id)===id);
@@ -61,6 +64,7 @@ function cardPage(id){
  <div class="tstats">${stat('ATK',c.atk)}${stat('DEF',c.def)}</div>
  <h3>${t('effect')}</h3><blockquote>${e(ef(c))}</blockquote>
  <h3>${t('where')}</h3>${src(c)}
+ ${c.ref?`<p class="mut">${t('dataFrom')} <a href="${e(c.ref)}" target="_blank" rel="noopener">Yugipedia</a></p>`:''}
  <a class="btn pri" href="${url}" target="_blank" rel="noopener">${t('report')}</a></div></div>
  ${rel.length?`<h2>${t('related')}</h2><div class="rel">${rel.map(x=>`<a class="c" href="#/card/${e(x.id)}">${im(x)}<span>${e(nm(x))}</span></a>`).join('')}</div>`:''}`;
 }
@@ -84,3 +88,10 @@ window.addEventListener('hashchange',render);
 fetch('data/cards.json').then(r=>r.json()).then(j=>{D=j;render()}).catch(()=>{$('#app').innerHTML=`<p>${t('err')}</p>`});
 function countUp(){document.querySelectorAll('.stat b').forEach(el=>{const to=+el.dataset.n;if(!to||matchMedia('(prefers-reduced-motion:reduce)').matches){el.textContent=to;return}const t0=performance.now();(function f(now){const p=Math.min((now-t0)/900,1);el.textContent=Math.round(to*p);if(p<1)requestAnimationFrame(f)})(t0)})}
 document.addEventListener('pointermove',ev=>{const el=ev.target.closest&&ev.target.closest('.c,.tilt');if(!el)return;const im=el.classList.contains('tilt')?el:el.querySelector('.im');if(!im)return;const r=im.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;im.style.setProperty('--rx',((.5-y)*14)+'deg');im.style.setProperty('--ry',((x-.5)*14)+'deg');im.style.setProperty('--mx',x*100+'%');im.style.setProperty('--my',y*100+'%')});
+function pager(p,n){
+ if(n<2)return '';
+ const ps=[...new Set([1,n,p-1,p,p+1])].filter(x=>x>=1&&x<=n).sort((x,y)=>x-y);
+ let h='',last=0;
+ for(const x of ps){if(x-last>1)h+='<span class="pg gap">…</span>';h+=`<button class="pg${x===p?' on':''}" data-p="${x}"${x===p?' aria-current="page"':''}>${x}</button>`;last=x}
+ return `<nav class="pager" aria-label="${t('pages')}"><button class="pg" data-p="${p-1}"${p<2?' disabled':''} aria-label="←">←</button>${h}<button class="pg" data-p="${p+1}"${p>=n?' disabled':''} aria-label="→">→</button></nav>`;
+}

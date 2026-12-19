@@ -1,0 +1,782 @@
+[
+ {
+  "id": "tf3-5182",
+  "name": {
+   "en": "Amazoness Arena",
+   "it": "Amazoness Arena"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "When this card is activated, increase the Life Points of both players by 600 points. Each time a player declares an attack with a monster, they can pay 100 Life Points to inflict 100 points of damage to the opponent's Life Points at the end of the Damage Step."
+  },
+  "ref": "https://yugipedia.com/wiki/Amazoness_Arena_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3786",
+  "name": {
+   "en": "Amphibian Angel - Frog-hael",
+   "it": "Amphibian Angel - Frog-hael"
+  },
+  "type": "Effect Monster",
+  "atk": 1400,
+  "def": 800,
+  "effect": {
+   "en": "You can Special Summon this card from your hand by Tributing 2 monsters you control. When you Special Summon it this way, you can Special Summon as many \"Frog\" monsters as possible from your Graveyard. As long as there are other cards on your Field, your opponent cannot attack this card."
+  },
+  "ref": "https://yugipedia.com/wiki/Amphibian_Angel_-_Frog-hael_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-6959",
+  "name": {
+   "en": "Armament of the Lethal Lords",
+   "it": "Armament of the Lethal Lords"
+  },
+  "type": "Effect Monster",
+  "atk": 2500,
+  "def": 2500,
+  "effect": {
+   "en": "This card cannot be Special Summoned. This card must be Tribute Summoned by Tributing 3 Warrior-Type monsters on your side of the field. If this card attacks your opponent's Life Points directly and makes them 0, the controller of this card wins the Match."
+  },
+  "ref": "https://yugipedia.com/wiki/Armament_of_the_Lethal_Lords_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3782",
+  "name": {
+   "en": "Attribute Bomb",
+   "it": "Attribute Bomb"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Declare an Attribute. When the equipped monster is destroyed in battle by a monster of that Attribute, inflict 1000 damage to your opponent."
+  },
+  "ref": "https://yugipedia.com/wiki/Attribute_Bomb_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3784",
+  "name": {
+   "en": "Attribute Chameleon",
+   "it": "Attribute Chameleon"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Select 1 face-up monster on your opponent's field, and assign it a new Attribute, which lasts until the End Phase. You can use this effect one time a turn, and only during your opponent's turn."
+  },
+  "ref": "https://yugipedia.com/wiki/Attribute_Chameleon_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3783",
+  "name": {
+   "en": "Attribute Gravity",
+   "it": "Attribute Gravity"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "If there are face-up monsters of the same Attribute on both player's fields, any monsters able to attack must attack monsters of the same Attribute."
+  },
+  "ref": "https://yugipedia.com/wiki/Attribute_Gravity_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3781",
+  "name": {
+   "en": "Attribute Mastery",
+   "it": "Attribute Mastery"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Declare an Attribute. When the equipped monster fights a monster of that Attribute, that monster is destroyed without applying damage calculation."
+  },
+  "ref": "https://yugipedia.com/wiki/Attribute_Mastery_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3749",
+  "name": {
+   "en": "B.E.S. Assault Core",
+   "it": "B.E.S. Assault Core"
+  },
+  "type": "Effect Monster",
+  "atk": 1300,
+  "def": 2000,
+  "effect": {
+   "en": "If your opponent controls a monster and you control no monsters, you can Special Summon this card from your hand."
+  },
+  "ref": "https://yugipedia.com/wiki/B.E.S._Assault_Core_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3754",
+  "name": {
+   "en": "Burst Impact",
+   "it": "Burst Impact"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "You can activate this card when a \"Elemental Hero Burstinatrix\" is face-up on your side of the field. All cards on the field except \"Elemental Hero Burstinatrix\" are destroyed, and the destroyed monster's controller receives damage equal to the number of monsters destroyed x 300."
+  },
+  "ref": "https://yugipedia.com/wiki/Burst_Impact_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3745",
+  "name": {
+   "en": "Cenozoic Fossil Knight - Skullger",
+   "it": "Cenozoic Fossil Knight - Skullger"
+  },
+  "type": "Fusion Monster",
+  "atk": 2000,
+  "def": 800,
+  "effect": {
+   "en": "1 Rock-Type monster in your Graveyard + 1 Level 4 or lower monster in your opponent's Graveyard This card cannot be Special Summoned except by the effect of \"Fossil Fusion\"."
+  },
+  "ref": "https://yugipedia.com/wiki/Cenozoic_Fossil_Knight_-_Skullger_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3741",
+  "name": {
+   "en": "Crowning of the Emperor",
+   "it": "Crowning of the Emperor"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "By Tributing 1 \"Toy Soldier\" face-up on your side of the field, Special Summon 1 \"Toy Emperor\" from your hand or Deck."
+  },
+  "ref": "https://yugipedia.com/wiki/Crowning_of_the_Emperor_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3758",
+  "name": {
+   "en": "Crystal Slicer",
+   "it": "Crystal Slicer"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Send 1 \"Crystal Beast\" monster from your hand to the Graveyard. The original ATK of 1 face-up monster on your opponent's field is reduced by half. Your opponent draws 1 card."
+  },
+  "ref": "https://yugipedia.com/wiki/Crystal_Slicer_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5178",
+  "name": {
+   "en": "Cupid Kiss",
+   "it": "Cupid Kiss"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "If the equipped monster attacks a monster with a \"Maiden Counter\" on it and the controller of the equipped monster takes Battle Damage, take control of the monster that inflicts Battle Damage to a player's Life Points at the end of the Damage Step."
+  },
+  "ref": "https://yugipedia.com/wiki/Cupid_Kiss_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3769",
+  "name": {
+   "en": "Dark Archetype",
+   "it": "Dark Archetype"
+  },
+  "type": "Effect Monster",
+  "atk": 1400,
+  "def": 400,
+  "effect": {
+   "en": "When this card is destroyed in battle and sent to the Graveyard, you can Special Summon 1 monster from your Deck with an ATK less than the Battle Damage you received."
+  },
+  "ref": "https://yugipedia.com/wiki/Dark_Archetype_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5187",
+  "name": {
+   "en": "Dark Arena",
+   "it": "Dark Arena"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Both players select the attack targets for their opponent. All face-up monsters on the field must attack when possible."
+  },
+  "ref": "https://yugipedia.com/wiki/Dark_Arena_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3770",
+  "name": {
+   "en": "Dark Psycho Eye",
+   "it": "Dark Psycho Eye"
+  },
+  "type": "Effect Monster",
+  "atk": 400,
+  "def": 1100,
+  "effect": {
+   "en": "When this card is destroyed, you gain control of 1 face-up monster on your opponent's Field until the End Phase."
+  },
+  "ref": "https://yugipedia.com/wiki/Dark_Psycho_Eye_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5184",
+  "name": {
+   "en": "Dark Scorpion - Tragedy of Love",
+   "it": "Dark Scorpion - Tragedy of Love"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "You can only activate this card when there are \"Don Zaloog\"and \"Dark Scorpion - Meanae the Thorn\" face-up on your side of the field. Send 1 \"Dark Scorpion - Meanae the Thorn\" from your side of your field to the Graveyard to destroy all of your opponent's monsters."
+  },
+  "ref": "https://yugipedia.com/wiki/Dark_Scorpion_-_Tragedy_of_Love_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5183",
+  "name": {
+   "en": "Dark Scorpion Retreat",
+   "it": "Dark Scorpion Retreat"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "You can only activate this card when you have either \"Don Zaloog\", \"Cliff the Trap Remover\", \"Dark Scorpion - Chick the Yellow\", \"Dark Scorpion - Gorg the Strong\", and \"Dark Scorpion - Meanae the Thorn\" face-up on your side of the field. Return them to their owner's hands."
+  },
+  "ref": "https://yugipedia.com/wiki/Dark_Scorpion_Retreat_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5179",
+  "name": {
+   "en": "Defense Maiden",
+   "it": "Defense Maiden"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "You can only activate this card while there is a face-up \"Maiden in Love\" on your side of the field. When your opponent attacks one of your monsters, you can change the target of that attack to a face-up \"Maiden in Love\" on your side of the field."
+  },
+  "ref": "https://yugipedia.com/wiki/Defense_Maiden_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3759",
+  "name": {
+   "en": "Destiny Mind",
+   "it": "Destiny Mind"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Activate when you control no face-up \"Destiny Hero\" monsters. Special Summon 1 Level 3 or lower \"Destiny Hero\" monster from your Deck."
+  },
+  "ref": "https://yugipedia.com/wiki/Destiny_Mind_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5172",
+  "name": {
+   "en": "Dizzy Angel",
+   "it": "Dizzy Angel"
+  },
+  "type": "Effect Monster",
+  "atk": 1800,
+  "def": 400,
+  "effect": {
+   "en": "This card is not destroyed by the effect of \"Flipping the Table\"."
+  },
+  "ref": "https://yugipedia.com/wiki/Dizzy_Angel_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5171",
+  "name": {
+   "en": "Dizzy Tiger",
+   "it": "Dizzy Tiger"
+  },
+  "type": "Effect Monster",
+  "atk": 1800,
+  "def": 600,
+  "effect": {
+   "en": "Negate the effect of face-down Defense Position Flip Effect Monsters attacked by this card."
+  },
+  "ref": "https://yugipedia.com/wiki/Dizzy_Tiger_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3744",
+  "name": {
+   "en": "Efflorescent Knight",
+   "it": "Efflorescent Knight"
+  },
+  "type": "Effect Monster",
+  "atk": 2000,
+  "def": 1200,
+  "effect": {
+   "en": "Decrease the ATK of this card by 600 points during each of your End Phases."
+  },
+  "ref": "https://yugipedia.com/wiki/Efflorescent_Knight_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3771",
+  "name": {
+   "en": "Flame Wall",
+   "it": "Flame Wall"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "As long as there is a Pyro-Type monster in your Graveyard, any damage you would receive from the effects of your opponent's cards becomes 0."
+  },
+  "ref": "https://yugipedia.com/wiki/Flame_Wall_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5174",
+  "name": {
+   "en": "Flipping the Table",
+   "it": "Flipping the Table"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "You can only use this card's effect while a monster that includes \"Dizzy\" in its card name is face-up on your side of the field. Destroy all cards except this card on your side of the field. Select and destroy cards on your opponent's field equal to the number of cards you have destroyed by this effect. You cannot Normal Summon or Set a monster the turn you use this effect."
+  },
+  "ref": "https://yugipedia.com/wiki/Flipping_the_Table_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3767",
+  "name": {
+   "en": "Fog Palace",
+   "it": "Fog Palace"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "When 1 monster you control is destroyed and sent to the Graveyard, you can Special Summon it to your field, but the Monster Card Zone the monster occupied can no longer be used. When the effect of this card leaves you without any usable Monster Card Zones, send this card and your entire hand to the Graveyard, then add 4 cards from your Graveyard to your hand. You cannot conduct your Battle Phase during the turn this effect is activated."
+  },
+  "ref": "https://yugipedia.com/wiki/Fog_Palace_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5180",
+  "name": {
+   "en": "Happy Marriage",
+   "it": "Happy Marriage"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "This card can only be activated while a face-up monster that is owned by your opponent is on your side of the field. Increase the ATK of the equipped monster by the ATK of that monster."
+  },
+  "ref": "https://yugipedia.com/wiki/Happy_Marriage_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5173",
+  "name": {
+   "en": "Hot Sauce Bottle",
+   "it": "Hot Sauce Bottle"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "When this face-down card is destroyed and sent to the Graveyard, inflict 500 damage to your opponent."
+  },
+  "ref": "https://yugipedia.com/wiki/Hot_Sauce_Bottle_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3723",
+  "name": {
+   "en": "Infinite Fiend Mirror",
+   "it": "Infinite Fiend Mirror"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "While there is a face-up \"Load of Darkness\" on the field, Special Summon a \"Dark Creator Token\" in each of its owner's empty Monster Card Zone during each of their End Phases. It has the same Type, Attribute, Level, ATK and DEF as \"Load of Darkness\". When \"Load of Darkness\" on the field is destroyed, destroy all \"Dark Creator Token\"."
+  },
+  "ref": "https://yugipedia.com/wiki/Infinite_Fiend_Mirror_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3762",
+  "name": {
+   "en": "Kiteroid",
+   "it": "Kiteroid"
+  },
+  "type": "Effect Monster",
+  "atk": 200,
+  "def": 400,
+  "effect": {
+   "en": "Activate when you discard this card from your hand during damage calculation after a direct attack. Any Battle Damage you would receive from that direct attack becomes 0. Only once, if you remove this card from the game when it is in your Graveyard, any Battle Damage you would receive from a direct attack becomes 0."
+  },
+  "ref": "https://yugipedia.com/wiki/Kiteroid_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3738",
+  "name": {
+   "en": "Last Machine Acid Virus",
+   "it": "Last Machine Acid Virus"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Tribute 1 WATER monster. Check all monsters on your opponent's side of the field, your opponent's hand, and all cards they draw (until the end of your opponent's 3rd turn after this card's activation), and destroy all Machine-Type monsters."
+  },
+  "ref": "https://yugipedia.com/wiki/Last_Machine_Acid_Virus_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-7993",
+  "name": {
+   "en": "Lorelei, the Symphonic Arsenal",
+   "it": "Lorelei, the Symphonic Arsenal"
+  },
+  "type": "Effect Monster",
+  "atk": 2400,
+  "def": 2000,
+  "effect": {
+   "en": "This card cannot be Special Summoned. To Tribute Summon this card, you must Tribute 3 Machine-Type monsters. If this card attacks your opponent directly and reduces their Life Points to 0, you win the Match."
+  },
+  "ref": "https://yugipedia.com/wiki/Lorelei,_the_Symphonic_Arsenal_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3746",
+  "name": {
+   "en": "Mesozoic Fossil Knight - Skullknight",
+   "it": "Mesozoic Fossil Knight - Skullknight"
+  },
+  "type": "Fusion Monster",
+  "atk": 2400,
+  "def": 1100,
+  "effect": {
+   "en": "1 Rock-Type monster in your Graveyard + 1 Level 5 or 6 monster in your opponent's Graveyard This card cannot be Special Summoned except by the effect of \"Fossil Fusion\". When there is a monster your opponent controls after this monster's first attack of your Battle Phase, this monster can attack once again during the same Battle Phase."
+  },
+  "ref": "https://yugipedia.com/wiki/Mesozoic_Fossil_Knight_-_Skullknight_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-7263",
+  "name": {
+   "en": "Paleozoic Fossil Dragon - Skullgeoth",
+   "it": "Paleozoic Fossil Dragon - Skullgeoth"
+  },
+  "type": "Fusion Monster",
+  "atk": 3500,
+  "def": 0,
+  "effect": {
+   "en": "1 Rock-Type monster in your Graveyard + 1 Level 8 or higher monster in your opponent's Graveyard This card cannot be Special Summoned except by the effect of \"Fossil Fusion\". When this card attacks, you can switch the ATK and DEF of the attack-target monster during the Damage Step only. During battle between that attacking card and a Defense Position monster whose DEF is lower than the ATK of that card, inflict the difference as Battle Damage to your opponent's Life Points."
+  },
+  "ref": "https://yugipedia.com/wiki/Paleozoic_Fossil_Dragon_-_Skullgeoth_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-7253",
+  "name": {
+   "en": "Paleozoic Fossil Knight - Skullking",
+   "it": "Paleozoic Fossil Knight - Skullking"
+  },
+  "type": "Fusion Monster",
+  "atk": 2800,
+  "def": 1300,
+  "effect": {
+   "en": "1 Rock-Type monster in your Graveyard + 1 Level 7 or higher monster in your opponent's Graveyard This card cannot be Special Summoned except by the effect of \"Fossil Fusion\". When there is a monster your opponent controls after this monster's first attack of your Battle Phase, this monster can attack once again during the same Battle Phase. During battle between that attacking card and a Defense Position monster whose DEF is lower than the ATK of that card, inflict the difference as Battle Damage to your opponent's Life Points."
+  },
+  "ref": "https://yugipedia.com/wiki/Paleozoic_Fossil_Knight_-_Skullking_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3788",
+  "name": {
+   "en": "Power Zone",
+   "it": "Power Zone"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "When a monster is destroyed by battle, the monster's controller takes damage equal to the destroyed monster's original ATK."
+  },
+  "ref": "https://yugipedia.com/wiki/Power_Zone_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3761",
+  "name": {
+   "en": "Pride Shout",
+   "it": "Pride Shout"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "If a monster you control with 0 ATK receives a direct attack, inflict damage to your opponent equal to the DEF of the attacking monster at the end of the Damage Step."
+  },
+  "ref": "https://yugipedia.com/wiki/Pride_Shout_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5176",
+  "name": {
+   "en": "Ritual of Lithmus",
+   "it": "Ritual of Lithmus"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "This card is used to Ritual Summon \"Swordsman Of Doom Lithmus\". You must also Tribute monsters whose total Levels equal 8 or more from the field or your hand."
+  },
+  "ref": "https://yugipedia.com/wiki/Ritual_of_Lithmus_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3768",
+  "name": {
+   "en": "Sacred Protective Barrier",
+   "it": "Sacred Protective Barrier"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "When you Summon a Rock-Type monster, change that monster in Defense Position and place 1 Protection Counter on it. When the monster with a Protection Counter is destroyed, remove 1 Protection Counter from play instead."
+  },
+  "ref": "https://yugipedia.com/wiki/Sacred_Protective_Barrier_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3743",
+  "name": {
+   "en": "Scab Scar Knight",
+   "it": "Scab Scar Knight"
+  },
+  "type": "Effect Monster",
+  "atk": 0,
+  "def": 0,
+  "effect": {
+   "en": "You can only have 1 \"Scab Scar Knight\" on your side of the field. This card cannot be destroyed by battle. If this card is in face-up Defense Position on the field, destroy this card. All opponent's monsters must attack this card if possible. At the end of the Battle Phase, you can take control of an opponent's monster that battles this card."
+  },
+  "ref": "https://yugipedia.com/wiki/Scab_Scar_Knight_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3750",
+  "name": {
+   "en": "Shield Recovery",
+   "it": "Shield Recovery"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Put 3 counters on 1 \"Big Core\" or \"B.E.S.\" monster on the field."
+  },
+  "ref": "https://yugipedia.com/wiki/Shield_Recovery_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3734",
+  "name": {
+   "en": "Suit of Sword X",
+   "it": "Suit of Sword X"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Toss a coin once. One of the following effects is applied. ●Heads: Destroy all monsters your opponent controls. ●Tails: Destroy all monsters you control."
+  },
+  "ref": "https://yugipedia.com/wiki/Suit_of_Sword_X_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-5175",
+  "name": {
+   "en": "Swordsman Of Doom Lithmus",
+   "it": "Swordsman Of Doom Lithmus"
+  },
+  "type": "Ritual Monster",
+  "atk": 0,
+  "def": 0,
+  "effect": {
+   "en": "This card can only be Ritual Summoned with the Ritual Spell Card, \"Ritual of Lithmus\". This card is not destroyed as a result of battle and is unaffected by the effects of Trap Cards. As long as there is a face-up Trap Card on the field, the ATK and DEF of this card become 3000."
+  },
+  "ref": "https://yugipedia.com/wiki/Swordsman_Of_Doom_Lithmus_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3731",
+  "name": {
+   "en": "The Material Lord",
+   "it": "The Material Lord"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Activate only when a Level 4 or higher \"Arcana Force\" monster is in your Graveyard. By sending a Level 5 or 6 \"Arcana Force\" monster from your hand to the Graveyard, add 1 \"The Spiritual Lord\" from your Deck to your hand."
+  },
+  "ref": "https://yugipedia.com/wiki/The_Material_Lord_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3753",
+  "name": {
+   "en": "The Rival's Name",
+   "it": "The Rival's Name"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Select 1 monster from your opponent's Graveyard. This card becomes a Monster Card (Spellcaster-Type/LIGHT/Level 1/ATK 0/DEF 0) and is Special Summoned to your Monster Card Zone. (This card is still treated as a Spell Card.)"
+  },
+  "ref": "https://yugipedia.com/wiki/The_Rival's_Name_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3730",
+  "name": {
+   "en": "The Sky Lord",
+   "it": "The Sky Lord"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Activate only when a Level 7 or higher \"Arcana Force\" monster is in your Graveyard. By sending this face-up card and 1 \"The Material Lord\", and \"The Spiritual Lord\" you control to the Graveyard, Special Summon 1 \"Arcana Force Ex - The Light Ruler\" from your hand, Deck, or Graveyard, ignoring the Summoning conditions."
+  },
+  "ref": "https://yugipedia.com/wiki/The_Sky_Lord_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3732",
+  "name": {
+   "en": "The Spiritual Lord",
+   "it": "The Spiritual Lord"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Activate only when a Level 5 or 6 or higher \"Arcana Force\" monster is in your Graveyard. By sending a Level 7 or higher \"Arcana Force\" monster from your hand to the Graveyard, add 1 \"The Sky Lord\" from your Deck to your hand."
+  },
+  "ref": "https://yugipedia.com/wiki/The_Spiritual_Lord_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3773",
+  "name": {
+   "en": "The Unchosen One",
+   "it": "The Unchosen One"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "You can activate this card when your opponent controls 2 or more monsters. Your opponent selects 1 monster, then you select and destroy 1 other monster. Then, Special Summon the destroyed monster from your opponent's Graveyard in Attack Position. You cannot conduct your Battle Phase during this turn."
+  },
+  "ref": "https://yugipedia.com/wiki/The_Unchosen_One_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3740",
+  "name": {
+   "en": "Toy Emperor",
+   "it": "Toy Emperor"
+  },
+  "type": "Effect Monster",
+  "atk": 2300,
+  "def": 800,
+  "effect": {
+   "en": "When this card destroys an opponent's monster as a result of battle, you can add 1 Trap Card from your Deck to your hand."
+  },
+  "ref": "https://yugipedia.com/wiki/Toy_Emperor_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-7992",
+  "name": {
+   "en": "Tyr, the Vanquishing Warlord",
+   "it": "Tyr, the Vanquishing Warlord"
+  },
+  "type": "Effect Monster",
+  "atk": 3000,
+  "def": 3000,
+  "effect": {
+   "en": "This card cannot be Special Summoned. To Tribute Summon this card, you must Tribute 3 Fairy-Type monsters. If this card attacks your opponent directly and reduces their Life Points to 0, you win the Match."
+  },
+  "ref": "https://yugipedia.com/wiki/Tyr,_the_Vanquishing_Warlord_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3772",
+  "name": {
+   "en": "Volcanic Wall",
+   "it": "Volcanic Wall"
+  },
+  "type": "Spell Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Once per turn, you can send 3 cards from the top of your Deck to the Graveyard. For each Pyro-Type monster sent to the Graveyard by this effect, inflict 500 points of damage to your opponent. Your monsters cannot attack during this turn."
+  },
+  "ref": "https://yugipedia.com/wiki/Volcanic_Wall_(Tag_Force_3)",
+  "extra": true
+ },
+ {
+  "id": "tf3-3766",
+  "name": {
+   "en": "Zero Sprite",
+   "it": "Zero Sprite"
+  },
+  "type": "Trap Card",
+  "atk": null,
+  "def": null,
+  "effect": {
+   "en": "Equip this card to 1 monster on the field. The equipped monster's original ATK becomes 0, but it can attack twice during the same Battle Phase."
+  },
+  "ref": "https://yugipedia.com/wiki/Zero_Sprite_(Tag_Force_3)",
+  "extra": true
+ }
+]

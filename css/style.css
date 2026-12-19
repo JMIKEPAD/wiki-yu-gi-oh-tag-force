@@ -99,16 +99,27 @@ blockquote{margin:0;padding:12px 16px;background:var(--bg);border-left:4px solid
 /* v4 - sfondo piu visibile, scheda carta tricolore */
 .det{border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(120deg,var(--slifer),var(--ra),var(--obelisk)) border-box}
 .det .im{box-shadow:-16px 0 38px #d63a2f44,16px 0 38px #2f62e044,0 -16px 38px #f2c23044}
-/* v7 - sfondo statico: colori ai bordi, centro neutro per la leggibilita */
+
+/* v8 - sfondo statico: quattro angoli, giallo piu presente perche e un colore chiaro */
 body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
 background:
 radial-gradient(ellipse 60% 50% at 0% 0%,#2f62e033,transparent 70%),
 radial-gradient(ellipse 55% 50% at 100% 100%,#d63a2f2b,transparent 70%),
-radial-gradient(ellipse 40% 35% at 100% 0%,#f2c23040,transparent 70%),
+radial-gradient(ellipse 50% 45% at 100% 0%,#f2c23059,transparent 70%),
+radial-gradient(ellipse 50% 45% at 0% 100%,#f2c2304d,transparent 70%),
 repeating-linear-gradient(115deg,transparent 0 38px,#0a123007 38px 40px)}
 @media(prefers-color-scheme:dark){body::before{background:
 radial-gradient(ellipse 60% 50% at 0% 0%,#2f62e066,transparent 70%),
 radial-gradient(ellipse 55% 50% at 100% 100%,#d63a2f55,transparent 70%),
-radial-gradient(ellipse 40% 35% at 100% 0%,#f2c23033,transparent 70%),
+radial-gradient(ellipse 50% 45% at 100% 0%,#f2c2304d,transparent 70%),
+radial-gradient(ellipse 50% 45% at 0% 100%,#f2c23040,transparent 70%),
 repeating-linear-gradient(115deg,transparent 0 38px,#ffffff08 38px 40px)}}
+/* v9 - paginazione */
+.pager{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:24px 0}
+.pg{min-width:40px;padding:8px 12px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;cursor:pointer}
+.pg.on{background:var(--hd);color:var(--hf);border-color:var(--hd)}
+.pg:disabled{opacity:.4;cursor:default}
+.pg.gap{border:0;background:none;min-width:0;padding:8px 2px;cursor:default}
+/* v10 - dorso di carta come segnaposto quando manca l'immagine */
+.im{background:radial-gradient(circle,var(--ra) 0 13%,transparent 14% 25%,#fff4 26% 28%,transparent 29%),linear-gradient(160deg,var(--obelisk),var(--navy))}
 
