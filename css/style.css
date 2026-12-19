@@ -122,4 +122,18 @@ repeating-linear-gradient(115deg,transparent 0 38px,#ffffff08 38px 40px)}}
 .pg.gap{border:0;background:none;min-width:0;padding:8px 2px;cursor:default}
 /* v10 - dorso di carta come segnaposto quando manca l'immagine */
 .im{background:radial-gradient(circle,var(--ra) 0 13%,transparent 14% 25%,#fff4 26% 28%,transparent 29%),linear-gradient(160deg,var(--obelisk),var(--navy))}
+/* v11 - draft, ricette, sfida, collezione */
+button.c{background:none;border:0;padding:0;font:inherit;color:inherit;text-align:left;cursor:pointer}
+.dgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.opts{display:flex;flex-wrap:wrap;gap:12px;margin:12px 0}
+.opts label{display:flex;flex-direction:column;gap:4px;font-size:.85rem;color:var(--mut)}
+.opts .tile{min-width:200px}
+.tabs{display:flex;gap:8px;margin:12px 0}
+.btn.on{background:var(--hd);color:var(--hf);border-color:var(--hd)}
+textarea{width:100%;font:.9rem ui-monospace,Consolas,monospace;padding:10px;border:1px solid var(--bd);border-radius:8px;background:var(--card);color:var(--fg)}
+.dsum{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px}
+.dsum>div{background:var(--card);border:1px solid var(--bd);border-radius:10px;padding:10px 14px}
+progress{width:min(280px,60%);vertical-align:middle}
+.duo{display:flex;align-items:center;gap:16px;flex-wrap:wrap;font-size:1.4rem;margin:16px 0;padding:18px;border-radius:12px;border:2px solid transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(120deg,var(--slifer),var(--ra),var(--obelisk)) border-box}
+.c.own .im::before{content:"\2713";position:absolute;top:4px;right:4px;z-index:2;background:var(--ra);color:#101a2e;border-radius:50%;width:22px;height:22px;display:grid;place-items:center;font-weight:800}
 

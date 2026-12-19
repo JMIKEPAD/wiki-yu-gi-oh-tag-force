@@ -8,9 +8,13 @@ Questo file viene aggiornato a ogni modifica del codice: stato, decisioni e cron
 |---|---|
 | 1. Sito base (homepage, database carte griglia/lista, ricerca, filtri, scheda carta, IT/EN, segnaposto ban list e online) | Fatto. Provato in locale e online |
 | 2. Dati dell'originale (carte e buste da Yugipedia) | Import eseguito. 179 nomi non risolti in `data/unresolved.txt`, da controllare |
-| 2b. Drop dei duellanti | Da fare. Fonte non ancora trovata |
+| 2b. Drop dei duellanti | Messo da parte (non è detto che il gioco li preveda). Possibile fonte alternativa: "nel mazzo di…" da Yugipedia |
 | 3. Segnalazioni senza account GitHub | Fatto. Modulo Tally pubblicato e collegato alle schede (da provare online) |
 | 3b. Restyling grafico (stile Duel Academy) | Fatto. Home ed effetti approvati; scheda carta e sfondo rifatti nella v3, da provare |
+| 3c. Collezione personale ("che ho / che mi mancano") | Fatto, da provare |
+| 3d. Draft di carte (mazzo da copiare a mano nel gioco, con codice da condividere con gli amici) | Fatto, da provare |
+| 3e. Draft partner e ricetta | Struttura pronta, mancano i dati reali (`data/recipes.json`) |
+| 3f. Sfida: estrazione di coppie di duellanti | Struttura pronta, mancano i dati reali (`data/teams.json`) |
 | 4. GitHub Actions per aggiornare i dati | Da fare, a fine progetto |
 | 5. Ban list | Da fare, dopo l'uscita del gioco |
 | 6. Collezione personale ("mi mancano") | Da fare |
@@ -25,6 +29,9 @@ Questo file viene aggiornato a ogni modifica del codice: stato, decisioni e cron
 - Le segnalazioni devono poterle fare tutti, quindi niente account GitHub: modulo esterno, risposte riviste a mano prima di entrare nei dati.
 - Modulo scelto: Tally (Google Forms non era creabile da Claude). Link: https://tally.so/r/OQPYzk. Campi: carta (precompilata dal sito), tipo di fonte, nome busta o duellante, versione del gioco, percentuale o prove (facoltativo), anti-spam captcha.
 - Sito bilingue italiano e inglese.
+- Draft: si sceglie una carta alla volta tra pacchetti casuali (default 40 carte, 5 per scelta, max 3 copie, niente Extra Deck); la lista si copia e si ricrea a mano nel gioco. Con lo stesso codice (seed) gli amici ottengono gli stessi pacchetti. Possibile anche pescare solo da una busta.
+- Partner e ricetta: si sceglie il partner tra 3 estratti e poi una delle sue ricette (mazzi del gioco). Sfida: estrazione casuale di una coppia di duellanti, con elenco di quelle già battute (salvato nel browser).
+- Collezione: salvata nel browser (`localStorage`), nessun account.
 - Stile grafico: Duel Academy (rosso Slifer, giallo Ra, blu Obelisk, atmosfera anime GX). Priorità: 1 homepage d'impatto, 2 effetti sulle carte, 3 scheda carta, 4 dettagli per tornare sul sito. Blu = buste, rosso = duellanti, giallo = segnalazioni.
 - CSS e JavaScript in file separati (`css/style.css`, `js/i18n.js`, `js/app.js`). Niente SCSS per ora: da rivalutare quando passiamo alle GitHub Actions.
 - Passaggio alle GitHub Actions solo a progetto finito.
@@ -34,6 +41,9 @@ Questo file viene aggiornato a ogni modifica del codice: stato, decisioni e cron
 - `index.html`: struttura della pagina.
 - `css/style.css`: stile (colori, griglia, modo scuro).
 - `js/i18n.js`: testi italiani e inglesi.
+- `js/features.js`: collezione, draft, partner e ricetta, sfida.
+- `data/recipes.json`: ricette dei partner `[{partner, name, cards:[{name, qty}]}]` (oggi solo esempi dimostrativi).
+- `data/teams.json`: coppie di duellanti `[{a, b}]` (oggi solo esempi dimostrativi).
 - `js/app.js`: logica del sito. In cima c'è `FORM`, il link al modulo Tally per le segnalazioni.
 - `data/cards.json`: carte (oggi 4 di esempio).
 - `data/card_ids.txt`, `data/sources_packs.json`, `data/sources.json`, `data/packs.json`, `data/unresolved.txt`: dati di partenza, fonti e scarti.
@@ -70,3 +80,5 @@ Questo file viene aggiornato a ogni modifica del codice: stato, decisioni e cron
 - 2026-12-19: riconoscimento dei nomi più robusto in `fetch_packs.py`: scarica una sola volta tutte le carte e le confronta ignorando accenti, trattini, cancelletti e punteggiatura (risolve casi come "Jinzo 7" = "Jinzo #7", "Ally of Justice - Catastor", "Cú Chulainn"), poi prova il passcode da Yugipedia. Aggiunti `data/aliases.json` opzionale e `.gitignore`. Dopo la prima esecuzione i nomi non risolti erano 179, da rieseguire per vedere il nuovo risultato.
 - 2026-12-19: `fetch_packs.py` ora gestisce le risposte vuote o limitate di Yugipedia: controlla la risposta, riprova con pause crescenti (rispetta `Retry-After`), salva ogni risposta in `scripts/.cache/wiki/` così un nuovo lancio riparte da dove si era fermato, e a fine corsa elenca le pagine non scaricate.
 - 2026-12-19: dopo il secondo import restavano 54 nomi non trovati: sono in gran parte carte che esistono solo nell'anime o nei videogiochi. `fetch_packs.py` ora crea per ognuna una carta extra (`data/extra_cards.json`, id `tf3-<numero interno>`) con tipo, ATK/DEF e testo presi dalla pagina "(Tag Force 3)" di Yugipedia, e ne conserva le buste. Senza immagine mostrano il dorso di una carta. La scheda carta indica la fonte dei dati. `unresolved.txt` ora elenca solo i nomi senza pagina su Yugipedia. Versione dei file `?v=10`.
+- 2026-12-19: dopo l'import delle carte extra (52 create) restavano 2 nomi senza dati. "Saurobeast Brachion" è il nome usato dal gioco per "Sauropod Brachion": aggiunto l'alias in `data/aliases.json` (ora gli alias possono contenere anche il nome corretto, non solo l'ID). Per "Crystal Counter" il controllo del passcode e la pagina "(Tag Force 3)" provano anche il titolo "(card)". I testi delle carte extra non hanno più spazi prima della punteggiatura né l'asterisco finale.
+- 2026-12-19: aggiunte le nuove funzioni (`js/features.js`): collezione personale (pulsante nella scheda carta, spunta sulle carte, filtro "che ho / che mi mancano"), pagina Draft con draft di carte e draft partner + ricetta, pagina Sfida con l'estrazione di coppie. Menu con due voci in più. Ricette e coppie usano file dati con esempi dimostrativi da sostituire. Corretta una gara di caricamento: il sito ora parte a pagina caricata (`load`). Provato con un browser simulato: filtri, collezione, draft completo da 40 carte (max 3 copie, annulla, stesso codice = stessi pacchetti), ricette, sfida. Versione dei file `?v=11`.

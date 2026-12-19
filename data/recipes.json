@@ -1,0 +1,4 @@
+[
+ {"partner":"Partner di esempio","name":"Ricetta di esempio","demo":true,"cards":[{"name":"Carta di esempio","qty":3}]},
+ {"partner":"Altro partner di esempio","name":"Altra ricetta di esempio","demo":true,"cards":[{"name":"Altra carta di esempio","qty":2}]}
+]
